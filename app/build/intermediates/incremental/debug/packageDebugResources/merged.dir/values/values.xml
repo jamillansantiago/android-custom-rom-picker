@@ -27,6 +27,7 @@
     <string name="channel_private">That link is private or an invite. Use the channel\'s public link (t.me/s/Channel).</string>
     <string name="channel_public_default">Public Telegram channel.</string>
     <string name="channel_removed">Channel removed: %1$s</string>
+    <string name="check_ota_update">Check for OTA update</string>
     <string name="clear_cache_message">Saved builds will be removed. Your favorites, channels and downloads are not touched.</string>
     <string name="clear_cache_title">Clear cache</string>
     <string name="clear_search">Clear search</string>
@@ -130,6 +131,7 @@
     <string name="no_more_posts">No more posts for now</string>
     <string name="offline_saved">Offline · showing saved content</string>
     <string name="open_in_telegram">Open in Telegram</string>
+    <string name="ota_update_available">New version available: %1$s</string>
     <string name="permission_denied">Storage permission denied: can\'t save to Downloads</string>
     <string name="remove_from_favorites">Remove from favorites</string>
     <string name="rom_details">View details</string>

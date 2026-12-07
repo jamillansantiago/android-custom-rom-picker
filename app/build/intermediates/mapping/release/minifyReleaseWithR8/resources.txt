@@ -1,80 +1,80 @@
-Marking string:delete_channel_message:2131361837 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_delete_message:2131361877 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:tab:2131362048 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:switch_role:2131362047 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:m3c_dialog:2131361969 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:delete_channel_message:2131361838 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_delete_message:2131361878 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:tab:2131362050 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:switch_role:2131362049 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_dialog:2131361970 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_window_insets_animation_callback:2131099751 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_compat_insets_dispatch:2131099741 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_on_apply_window_listener:2131099742 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:view_tree_view_model_store_owner:2131099769 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:view_tree_saved_state_registry_owner:2131099768 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:tab_explore:2131362050 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:tab_downloads:2131362049 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:tab_settings:2131362051 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:tab_explore:2131362052 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:tab_downloads:2131362051 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:tab_settings:2131362053 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_desc_ginkgo:2131361817 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_desc_rn9:2131361818 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_desc_vince:2131361819 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:error_open_downloads:2131361902 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:error_open_downloads:2131361903 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:androidx_compose_ui_view_composition_context:2131099690 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_close:2131361841 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:date_unknown:2131361833 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_favorite:2131361847 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_publication:2131361852 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_downloads_links:2131361845 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_links_note:2131361848 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_telegram_links:2131361854 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_open_post:2131361851 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_share:2131361853 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_copy_link:2131361842 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_view_channel:2131361856 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:error_no_browser:2131361900 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:indeterminate:2131361918 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:state_off:2131362041 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:state_on:2131362042 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:selected:2131362011 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:not_selected:2131362002 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:template_percent:2131362052 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:in_progress:2131361917 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:state_empty:2131362040 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_close:2131361842 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:date_unknown:2131361834 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_favorite:2131361848 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_publication:2131361853 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_downloads_links:2131361846 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_links_note:2131361849 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_telegram_links:2131361855 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_open_post:2131361852 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_share:2131361854 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_copy_link:2131361843 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_view_channel:2131361857 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:error_no_browser:2131361901 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:indeterminate:2131361919 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:state_off:2131362043 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:state_on:2131362044 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:selected:2131362013 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:not_selected:2131362003 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:template_percent:2131362054 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:in_progress:2131361918 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:state_empty:2131362042 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_unhandled_key_listeners:2131099750 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:load_more_loading:2131361932 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:load_more:2131361930 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:load_more_end:2131361931 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:load_more_loading:2131361933 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:load_more:2131361931 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:load_more_end:2131361932 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:hide_in_inspector_tag:2131099710 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:auto_clear_focus_behavior_tag:2131099693 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:m3c_bottom_sheet_drag_handle_description:2131361935 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:m3c_bottom_sheet_pane_title:2131361937 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:close_sheet:2131361832 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_bottom_sheet_drag_handle_description:2131361936 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_bottom_sheet_pane_title:2131361938 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:close_sheet:2131361833 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:wrapped_composition_tag:2131099770 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:action_refresh:2131361797 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:remove_from_favorites:2131362008 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:remove_from_favorites:2131362010 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:add_to_favorites:2131361801 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:search_hint:2131362010 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:clear_search:2131361829 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:link_fallback:2131361929 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:new_post:2131362000 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:fetch_empty:2131361909 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:fetch_http:2131361911 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_default_title:2131361857 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_manager_unavailable:2131361865 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:error_open_file:2131361903 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:m3c_bottom_sheet_collapse_description:2131361933 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:m3c_bottom_sheet_dismiss_description:2131361934 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:m3c_bottom_sheet_expand_description:2131361936 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:search_hint:2131362012 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:clear_search:2131361830 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:link_fallback:2131361930 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:new_post:2131362001 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:fetch_empty:2131361910 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:fetch_http:2131361912 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_default_title:2131361858 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_manager_unavailable:2131361866 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:error_open_file:2131361904 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_bottom_sheet_collapse_description:2131361934 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_bottom_sheet_dismiss_description:2131361935 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_bottom_sheet_expand_description:2131361937 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:androidx_startup:2131361804 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:pooling_container_listener_holder_tag:2131099728 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking attr:windowSplashScreenBackground:2130772021 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking attr:windowSplashScreenAnimatedIcon:2130772019 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking attr:splashScreenIconSize:2130772005 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking attr:postSplashScreenTheme:2130771999 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:default_popup_window_title:2131361836 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:default_popup_window_title:2131361837 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:compose_view_saveable_id_tag:2131099699 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_open_folder:2131361883 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:filter_add:2131361914 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_empty_title:2131361880 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_empty_message:2131361879 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_title:2131361891 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_subtitle:2131361886 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_open_folder:2131361884 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:filter_add:2131361915 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_empty_title:2131361881 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_empty_message:2131361880 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_title:2131361892 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_subtitle:2131361887 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:view_tree_on_back_pressed_dispatcher_owner:2131099767 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:inspection_slot_table_set:2131099714 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_not_found:2131361823 reachable: referenced from in_memory_r8_base_classes0.dex
@@ -83,14 +83,14 @@ Marking string:channel_network:2131361822 reachable: referenced from in_memory_r
 Marking string:channel_http:2131361820 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_invalid:2131361821 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_private:2131361824 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:m3c_snackbar_pane_title:2131361977 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:no_more_posts:2131362001 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:keep_one_channel:2131361919 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_snackbar_pane_title:2131361978 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:no_more_posts:2131362002 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:keep_one_channel:2131361920 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:hide_graphics_layer_in_inspector_tag:2131099708 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:androidx_compose_foundation_autofill:2131361802 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_refresh_on_open:2131362031 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_refresh_on_open_subtitle:2131362032 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:filter_all:2131361915 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_refresh_on_open:2131362033 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_refresh_on_open_subtitle:2131362034 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:filter_all:2131361916 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_screen_reader_focusable:2131099745 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_accessibility_heading:2131099739 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_accessibility_pane_title:2131099740 reachable: referenced from in_memory_r8_base_classes0.dex
@@ -98,80 +98,80 @@ Marking id:tag_state_description:2131099746 reachable: referenced from in_memory
 Marking id:tag_accessibility_actions:2131099737 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:accessibility_action_clickable_span:2131099648 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_accessibility_clickable_spans:2131099738 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_builds_count:2131362019 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_open_channel:2131362030 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_delete_channel:2131362025 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_builds_count:2131362021 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_open_channel:2131362032 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_delete_channel:2131362027 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:compose_prefetch_scheduler:2131099698 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:feed_title:2131361908 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:feed_brand_subtitle:2131361907 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_external_link:2131361846 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_direct_download:2131361843 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_open_chrome:2131361849 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_download:2131361844 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_open_in_chrome:2131361850 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_channel_link:2131361840 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:status_syncing:2131362046 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:status_results:2131362045 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:status_builds:2131362044 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:time_never:2131362056 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:time_now:2131362057 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:time_minutes:2131362055 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:time_hours:2131362054 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:time_days:2131362053 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:lang_zh:2131361927 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:lang_pt:2131361926 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:lang_pl:2131361925 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:lang_nl:2131361924 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:lang_it:2131361923 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:lang_fr:2131361922 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:lang_en:2131361920 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:lang_es:2131361921 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:clipboard_label:2131361830 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:link_copied:2131361928 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:filter_favorites:2131361916 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:feed_title:2131361909 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:feed_brand_subtitle:2131361908 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_external_link:2131361847 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_direct_download:2131361844 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_open_chrome:2131361850 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_download:2131361845 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_open_in_chrome:2131361851 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_channel_link:2131361841 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_syncing:2131362048 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_results:2131362047 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_builds:2131362046 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:time_never:2131362058 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:time_now:2131362059 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:time_minutes:2131362057 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:time_hours:2131362056 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:time_days:2131362055 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:lang_zh:2131361928 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:lang_pt:2131361927 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:lang_pl:2131361926 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:lang_nl:2131361925 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:lang_it:2131361924 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:lang_fr:2131361923 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:lang_en:2131361921 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:lang_es:2131361922 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:clipboard_label:2131361831 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:link_copied:2131361929 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:filter_favorites:2131361917 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_unhandled_key_event_manager:2131099749 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:report_drawn:2131099729 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:action_cancel:2131361793 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_about_title:2131362016 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_about_body:2131362013 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_about_note:2131362015 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_about_disclaimer:2131362014 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_about:2131362012 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_clear_cache:2131362022 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_clear_cache_subtitle:2131362023 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_data:2131362024 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_experience:2131362026 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_add_channel:2131362017 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_add_channel_subtitle:2131362018 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_channels:2131362021 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_title:2131362034 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_subtitle:2131362033 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_about_title:2131362018 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_about_body:2131362015 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_about_note:2131362017 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_about_disclaimer:2131362016 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_about:2131362014 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_clear_cache:2131362024 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_clear_cache_subtitle:2131362025 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_data:2131362026 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_experience:2131362028 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_add_channel:2131362019 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_add_channel_subtitle:2131362020 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_channels:2131362023 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_title:2131362036 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_subtitle:2131362035 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:action_delete:2131361796 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_note:2131361881 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_section_recent:2131361885 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_section_active:2131361884 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_footer:2131362027 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_note:2131361882 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_section_recent:2131361886 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_section_active:2131361885 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_footer:2131362029 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:action_clear:2131361794 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:is_pooling_container_tag:2131099715 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking font:manrope_variable:2131034112 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_started:2131361869 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_start_failed:2131361868 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:fetch_no_internet:2131361912 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:fetch_timeout:2131361913 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:fetch_failed:2131361910 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:tooltip_description:2131362058 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:tooltip_label:2131362059 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_started:2131361870 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_start_failed:2131361869 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:fetch_no_internet:2131361913 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:fetch_timeout:2131361914 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:fetch_failed:2131361911 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:tooltip_description:2131362060 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:tooltip_label:2131362061 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:consume_window_insets_tag:2131099700 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:empty_no_data_title:2131361894 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:empty_no_favorites_title:2131361896 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:empty_no_results_title:2131361898 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:empty_no_data_message:2131361893 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:empty_no_favorites_message:2131361895 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:empty_no_results_message:2131361897 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:empty_no_data_title:2131361895 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:empty_no_favorites_title:2131361897 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:empty_no_results_title:2131361899 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:empty_no_data_message:2131361894 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:empty_no_favorites_message:2131361896 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:empty_no_results_message:2131361898 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:action_clear_filters:2131361795 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking drawable:abc_vector_test:2130968578 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_android:2131361839 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:detail_telegram_tag:2131361855 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_android:2131361840 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:detail_telegram_tag:2131361856 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:accessibility_custom_action_0:2131099649 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:accessibility_custom_action_1:2131099650 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:accessibility_custom_action_2:2131099661 reachable: referenced from in_memory_r8_base_classes0.dex
@@ -204,65 +204,65 @@ Marking id:accessibility_custom_action_28:2131099670 reachable: referenced from 
 Marking id:accessibility_custom_action_29:2131099671 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:accessibility_custom_action_30:2131099673 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:accessibility_custom_action_31:2131099674 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:error_open_telegram:2131361904 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:error_open_chrome:2131361901 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_summary_active:2131361887 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_summary_complete:2131361889 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_summary_active_sub:2131361888 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_summary_done_sub:2131361890 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:error_open_telegram:2131361905 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:error_open_chrome:2131361902 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_summary_active:2131361888 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_summary_complete:2131361890 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_summary_active_sub:2131361889 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_summary_done_sub:2131361891 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_removed:2131361826 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:app_name:2131361805 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_version:2131362035 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_cached_builds:2131362020 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:source_note:2131362039 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:delete_channel_title:2131361838 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:clear_cache_message:2131361827 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:clear_cache_title:2131361828 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_language:2131362028 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_delete_title:2131361878 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_version:2131362037 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_cached_builds:2131362022 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:source_note:2131362041 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:delete_channel_title:2131361839 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:clear_cache_message:2131361828 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:clear_cache_title:2131361829 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_language:2131362030 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_delete_title:2131361879 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:add_channel_title:2131361800 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:error_activate_channel:2131361899 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:error_update:2131361906 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:offline_saved:2131362003 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_removed:2131361867 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_remove_failed:2131361866 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:default_error_message:2131361835 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_cancel:2131361875 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_open_file:2131361882 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:downloads_delete:2131361876 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_status_unknown:2131361874 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_error_generic:2131361860 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_error_exists:2131361858 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_error_resume:2131361863 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_error_space:2131361864 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_error_network:2131361862 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_error_http:2131361861 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_error_file:2131361859 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_status_successful:2131361873 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_status_paused:2131361870 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_status_running:2131361872 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:download_status_pending:2131361871 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:error_activate_channel:2131361900 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:error_update:2131361907 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:offline_saved:2131362004 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_removed:2131361868 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_remove_failed:2131361867 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:default_error_message:2131361836 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_cancel:2131361876 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_open_file:2131361883 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:downloads_delete:2131361877 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_status_unknown:2131361875 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_error_generic:2131361861 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_error_exists:2131361859 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_error_resume:2131361864 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_error_space:2131361865 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_error_network:2131361863 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_error_http:2131361862 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_error_file:2131361860 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_status_successful:2131361874 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_status_paused:2131361871 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_status_running:2131361873 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:download_status_pending:2131361872 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:add_channel_message:2131361799 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:add_channel_formats:2131361798 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking style:DialogWindowTheme:2131427335 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking style:FloatingDialogWindowTheme:2131427338 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_language_subtitle:2131362029 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_language_subtitle:2131362031 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:action_add:2131361792 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:cache_cleared:2131361806 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:share_via:2131362037 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:share_chooser:2131362036 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:share_via:2131362039 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:share_chooser:2131362038 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:view_tree_disjoint_parent:2131099765 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:view_tree_lifecycle_owner:2131099766 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_already_added:2131361816 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_added:2131361815 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:channel_add_failed:2131361814 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:permission_denied:2131362005 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:date_yesterday:2131361834 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:rom_details:2131362009 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:open_in_telegram:2131362004 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_denied:2131362007 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:date_yesterday:2131361835 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:rom_details:2131362011 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:open_in_telegram:2131362005 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking attr:alpha:2130771970 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking attr:lStar:2130771996 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:error_read_channel:2131361905 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:error_read_channel:2131361906 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking style:EdgeToEdgeFloatingDialogWindowTheme:2131427337 reachable: referenced from in_memory_r8_base_classes0.dex
 android.content.res.Resources#getIdentifier present: true
 Web content present: false
@@ -714,7 +714,7 @@ parcel
 TertiaryFixedDim
 djv
 OnPrimaryFixedVariant
-1.1.0
+1.1.1
 AndroidOwner:onMeasure
 compositionLocalMap
 ACTION_SET_SELECTION
@@ -3396,77 +3396,77 @@ SrcAtop
 Popup:
 LocalWindowInfo
 Marking layout:custom_dialog:2131230720 used because it matches string pool constant custom_
-Marking string:empty_no_data_message:2131361893 used because it matches string pool constant empty
-Marking string:empty_no_data_title:2131361894 used because it matches string pool constant empty
-Marking string:empty_no_favorites_message:2131361895 used because it matches string pool constant empty
-Marking string:empty_no_favorites_title:2131361896 used because it matches string pool constant empty
-Marking string:empty_no_results_message:2131361897 used because it matches string pool constant empty
-Marking string:empty_no_results_title:2131361898 used because it matches string pool constant empty
+Marking string:empty_no_data_message:2131361894 used because it matches string pool constant empty
+Marking string:empty_no_data_title:2131361895 used because it matches string pool constant empty
+Marking string:empty_no_favorites_message:2131361896 used because it matches string pool constant empty
+Marking string:empty_no_favorites_title:2131361897 used because it matches string pool constant empty
+Marking string:empty_no_results_message:2131361898 used because it matches string pool constant empty
+Marking string:empty_no_results_title:2131361899 used because it matches string pool constant empty
 Marking id:blocking:2131099694 used because it matches string pool constant block
-Marking string:state_empty:2131362040 used because it matches string pool constant state
-Marking string:state_off:2131362041 used because it matches string pool constant state
-Marking string:state_on:2131362042 used because it matches string pool constant state
-Marking string:source_note:2131362039 used because it matches string pool constant source
+Marking string:state_empty:2131362042 used because it matches string pool constant state
+Marking string:state_off:2131362043 used because it matches string pool constant state
+Marking string:state_on:2131362044 used because it matches string pool constant state
+Marking string:source_note:2131362041 used because it matches string pool constant source
 Marking attr:shortcutMatchRequired:2130772004 used because it matches string pool constant short
-Marking string:delete_channel_message:2131361837 used because it matches string pool constant del
-Marking string:delete_channel_title:2131361838 used because it matches string pool constant del
+Marking string:delete_channel_message:2131361838 used because it matches string pool constant del
+Marking string:delete_channel_title:2131361839 used because it matches string pool constant del
 Marking id:title:2131099755 used because it matches string pool constant title
 Marking id:text:2131099752 used because it matches string pool constant text
 Marking id:text2:2131099753 used because it matches string pool constant text
 Marking integer:status_bar_notification_info_maxnum:2131165186 used because it matches string pool constant status
-Marking string:status_bar_notification_info_overflow:2131362043 used because it matches string pool constant status
-Marking string:status_builds:2131362044 used because it matches string pool constant status
-Marking string:status_results:2131362045 used because it matches string pool constant status
-Marking string:status_syncing:2131362046 used because it matches string pool constant status
-Marking string:open_in_telegram:2131362004 used because it matches string pool constant open
-Marking string:downloads_cancel:2131361875 used because it matches string pool constant downloads
-Marking string:downloads_delete:2131361876 used because it matches string pool constant downloads
-Marking string:downloads_delete_message:2131361877 used because it matches string pool constant downloads
-Marking string:downloads_delete_title:2131361878 used because it matches string pool constant downloads
-Marking string:downloads_empty_message:2131361879 used because it matches string pool constant downloads
-Marking string:downloads_empty_title:2131361880 used because it matches string pool constant downloads
-Marking string:downloads_note:2131361881 used because it matches string pool constant downloads
-Marking string:downloads_open_file:2131361882 used because it matches string pool constant downloads
-Marking string:downloads_open_folder:2131361883 used because it matches string pool constant downloads
-Marking string:downloads_section_active:2131361884 used because it matches string pool constant downloads
-Marking string:downloads_section_recent:2131361885 used because it matches string pool constant downloads
-Marking string:downloads_subtitle:2131361886 used because it matches string pool constant downloads
-Marking string:downloads_summary_active:2131361887 used because it matches string pool constant downloads
-Marking string:downloads_summary_active_sub:2131361888 used because it matches string pool constant downloads
-Marking string:downloads_summary_complete:2131361889 used because it matches string pool constant downloads
-Marking string:downloads_summary_done_sub:2131361890 used because it matches string pool constant downloads
-Marking string:downloads_title:2131361891 used because it matches string pool constant downloads
+Marking string:status_bar_notification_info_overflow:2131362045 used because it matches string pool constant status
+Marking string:status_builds:2131362046 used because it matches string pool constant status
+Marking string:status_results:2131362047 used because it matches string pool constant status
+Marking string:status_syncing:2131362048 used because it matches string pool constant status
+Marking string:open_in_telegram:2131362005 used because it matches string pool constant open
+Marking string:downloads_cancel:2131361876 used because it matches string pool constant downloads
+Marking string:downloads_delete:2131361877 used because it matches string pool constant downloads
+Marking string:downloads_delete_message:2131361878 used because it matches string pool constant downloads
+Marking string:downloads_delete_title:2131361879 used because it matches string pool constant downloads
+Marking string:downloads_empty_message:2131361880 used because it matches string pool constant downloads
+Marking string:downloads_empty_title:2131361881 used because it matches string pool constant downloads
+Marking string:downloads_note:2131361882 used because it matches string pool constant downloads
+Marking string:downloads_open_file:2131361883 used because it matches string pool constant downloads
+Marking string:downloads_open_folder:2131361884 used because it matches string pool constant downloads
+Marking string:downloads_section_active:2131361885 used because it matches string pool constant downloads
+Marking string:downloads_section_recent:2131361886 used because it matches string pool constant downloads
+Marking string:downloads_subtitle:2131361887 used because it matches string pool constant downloads
+Marking string:downloads_summary_active:2131361888 used because it matches string pool constant downloads
+Marking string:downloads_summary_active_sub:2131361889 used because it matches string pool constant downloads
+Marking string:downloads_summary_complete:2131361890 used because it matches string pool constant downloads
+Marking string:downloads_summary_done_sub:2131361891 used because it matches string pool constant downloads
+Marking string:downloads_title:2131361892 used because it matches string pool constant downloads
 Marking id:async:2131099692 used because it matches string pool constant async
-Marking string:navigation_menu:2131361999 used because it matches string pool constant nav
-Marking string:share_chooser:2131362036 used because it matches string pool constant share
-Marking string:share_via:2131362037 used because it matches string pool constant share
-Marking string:settings_about:2131362012 used because it matches string pool constant settings
-Marking string:settings_about_body:2131362013 used because it matches string pool constant settings
-Marking string:settings_about_disclaimer:2131362014 used because it matches string pool constant settings
-Marking string:settings_about_note:2131362015 used because it matches string pool constant settings
-Marking string:settings_about_title:2131362016 used because it matches string pool constant settings
-Marking string:settings_add_channel:2131362017 used because it matches string pool constant settings
-Marking string:settings_add_channel_subtitle:2131362018 used because it matches string pool constant settings
-Marking string:settings_builds_count:2131362019 used because it matches string pool constant settings
-Marking string:settings_cached_builds:2131362020 used because it matches string pool constant settings
-Marking string:settings_channels:2131362021 used because it matches string pool constant settings
-Marking string:settings_clear_cache:2131362022 used because it matches string pool constant settings
-Marking string:settings_clear_cache_subtitle:2131362023 used because it matches string pool constant settings
-Marking string:settings_data:2131362024 used because it matches string pool constant settings
-Marking string:settings_delete_channel:2131362025 used because it matches string pool constant settings
-Marking string:settings_experience:2131362026 used because it matches string pool constant settings
-Marking string:settings_footer:2131362027 used because it matches string pool constant settings
-Marking string:settings_language:2131362028 used because it matches string pool constant settings
-Marking string:settings_language_subtitle:2131362029 used because it matches string pool constant settings
-Marking string:settings_open_channel:2131362030 used because it matches string pool constant settings
-Marking string:settings_refresh_on_open:2131362031 used because it matches string pool constant settings
-Marking string:settings_refresh_on_open_subtitle:2131362032 used because it matches string pool constant settings
-Marking string:settings_subtitle:2131362033 used because it matches string pool constant settings
-Marking string:settings_title:2131362034 used because it matches string pool constant settings
-Marking string:settings_version:2131362035 used because it matches string pool constant settings
+Marking string:navigation_menu:2131362000 used because it matches string pool constant nav
+Marking string:share_chooser:2131362038 used because it matches string pool constant share
+Marking string:share_via:2131362039 used because it matches string pool constant share
+Marking string:settings_about:2131362014 used because it matches string pool constant settings
+Marking string:settings_about_body:2131362015 used because it matches string pool constant settings
+Marking string:settings_about_disclaimer:2131362016 used because it matches string pool constant settings
+Marking string:settings_about_note:2131362017 used because it matches string pool constant settings
+Marking string:settings_about_title:2131362018 used because it matches string pool constant settings
+Marking string:settings_add_channel:2131362019 used because it matches string pool constant settings
+Marking string:settings_add_channel_subtitle:2131362020 used because it matches string pool constant settings
+Marking string:settings_builds_count:2131362021 used because it matches string pool constant settings
+Marking string:settings_cached_builds:2131362022 used because it matches string pool constant settings
+Marking string:settings_channels:2131362023 used because it matches string pool constant settings
+Marking string:settings_clear_cache:2131362024 used because it matches string pool constant settings
+Marking string:settings_clear_cache_subtitle:2131362025 used because it matches string pool constant settings
+Marking string:settings_data:2131362026 used because it matches string pool constant settings
+Marking string:settings_delete_channel:2131362027 used because it matches string pool constant settings
+Marking string:settings_experience:2131362028 used because it matches string pool constant settings
+Marking string:settings_footer:2131362029 used because it matches string pool constant settings
+Marking string:settings_language:2131362030 used because it matches string pool constant settings
+Marking string:settings_language_subtitle:2131362031 used because it matches string pool constant settings
+Marking string:settings_open_channel:2131362032 used because it matches string pool constant settings
+Marking string:settings_refresh_on_open:2131362033 used because it matches string pool constant settings
+Marking string:settings_refresh_on_open_subtitle:2131362034 used because it matches string pool constant settings
+Marking string:settings_subtitle:2131362035 used because it matches string pool constant settings
+Marking string:settings_title:2131362036 used because it matches string pool constant settings
+Marking string:settings_version:2131362037 used because it matches string pool constant settings
 Marking integer:default_icon_animation_duration:2131165184 used because it matches string pool constant default
-Marking string:default_error_message:2131361835 used because it matches string pool constant default
-Marking string:default_popup_window_title:2131361836 used because it matches string pool constant default
+Marking string:default_error_message:2131361836 used because it matches string pool constant default
+Marking string:default_popup_window_title:2131361837 used because it matches string pool constant default
 Marking color:notification_action_color_filter:2130837509 used because it matches string pool constant not
 Marking color:notification_icon_bg_color:2130837510 used because it matches string pool constant not
 Marking dimen:notification_action_icon_size:2130903047 used because it matches string pool constant not
@@ -3506,7 +3506,7 @@ Marking layout:notification_template_custom_big:2131230725 used because it match
 Marking layout:notification_template_icon_group:2131230726 used because it matches string pool constant not
 Marking layout:notification_template_part_chronometer:2131230727 used because it matches string pool constant not
 Marking layout:notification_template_part_time:2131230728 used because it matches string pool constant not
-Marking string:not_selected:2131362002 used because it matches string pool constant not
+Marking string:not_selected:2131362003 used because it matches string pool constant not
 Marking attr:windowSplashScreenAnimatedIcon:2130772019 used because it matches string pool constant window
 Marking attr:windowSplashScreenAnimationDuration:2130772020 used because it matches string pool constant window
 Marking attr:windowSplashScreenBackground:2130772021 used because it matches string pool constant window
@@ -3553,7 +3553,7 @@ Marking layout:notification_template_icon_group:2131230726 used because it match
 Marking layout:notification_template_part_chronometer:2131230727 used because it matches string pool constant notification
 Marking layout:notification_template_part_time:2131230728 used because it matches string pool constant notification
 Marking id:parent_matrix:2131099727 used because it matches string pool constant parent
-Marking string:search_hint:2131362010 used because it matches string pool constant search
+Marking string:search_hint:2131362012 used because it matches string pool constant search
 Marking attr:font:2130771982 used because it matches string pool constant font
 Marking attr:fontProviderAuthority:2130771983 used because it matches string pool constant font
 Marking attr:fontProviderCerts:2130771984 used because it matches string pool constant font
@@ -3571,10 +3571,11 @@ Marking attr:activityAction:2130771968 used because it matches string pool const
 Marking attr:activityName:2130771969 used because it matches string pool constant activity
 Marking color:vector_tint_color:2130837512 used because it matches string pool constant vector
 Marking color:vector_tint_theme_color:2130837513 used because it matches string pool constant vector
-Marking string:date_unknown:2131361833 used because it matches string pool constant date
-Marking string:date_yesterday:2131361834 used because it matches string pool constant date
-Marking string:link_copied:2131361928 used because it matches string pool constant link
-Marking string:link_fallback:2131361929 used because it matches string pool constant link
+Marking string:ota_update_available:2131362006 used because it matches string pool constant ota
+Marking string:date_unknown:2131361834 used because it matches string pool constant date
+Marking string:date_yesterday:2131361835 used because it matches string pool constant date
+Marking string:link_copied:2131361929 used because it matches string pool constant link
+Marking string:link_fallback:2131361930 used because it matches string pool constant link
 Marking string:channel_add_failed:2131361814 used because it matches string pool constant channel
 Marking string:channel_added:2131361815 used because it matches string pool constant channel
 Marking string:channel_already_added:2131361816 used because it matches string pool constant channel
@@ -3622,15 +3623,15 @@ Marking id:accessibility_custom_action_7:2131099678 used because it matches stri
 Marking id:accessibility_custom_action_8:2131099679 used because it matches string pool constant accessibility
 Marking id:accessibility_custom_action_9:2131099680 used because it matches string pool constant accessibility
 Marking id:time:2131099754 used because it matches string pool constant time
-Marking string:time_days:2131362053 used because it matches string pool constant time
-Marking string:time_hours:2131362054 used because it matches string pool constant time
-Marking string:time_minutes:2131362055 used because it matches string pool constant time
-Marking string:time_never:2131362056 used because it matches string pool constant time
-Marking string:time_now:2131362057 used because it matches string pool constant time
+Marking string:time_days:2131362055 used because it matches string pool constant time
+Marking string:time_hours:2131362056 used because it matches string pool constant time
+Marking string:time_minutes:2131362057 used because it matches string pool constant time
+Marking string:time_never:2131362058 used because it matches string pool constant time
+Marking string:time_now:2131362059 used because it matches string pool constant time
 Marking attr:clearTop:2130771973 used because it matches string pool constant clear
-Marking string:clear_cache_message:2131361827 used because it matches string pool constant clear
-Marking string:clear_cache_title:2131361828 used because it matches string pool constant clear
-Marking string:clear_search:2131361829 used because it matches string pool constant clear
+Marking string:clear_cache_message:2131361828 used because it matches string pool constant clear
+Marking string:clear_cache_title:2131361829 used because it matches string pool constant clear
+Marking string:clear_search:2131361830 used because it matches string pool constant clear
 Marking id:action_container:2131099681 used because it matches string pool constant action
 Marking id:action_divider:2131099682 used because it matches string pool constant action
 Marking id:action_image:2131099683 used because it matches string pool constant action
@@ -3642,7 +3643,7 @@ Marking string:action_clear:2131361794 used because it matches string pool const
 Marking string:action_clear_filters:2131361795 used because it matches string pool constant action
 Marking string:action_delete:2131361796 used because it matches string pool constant action
 Marking string:action_refresh:2131361797 used because it matches string pool constant action
-Marking string:selected:2131362011 used because it matches string pool constant selected
+Marking string:selected:2131362013 used because it matches string pool constant selected
 Marking style:FloatingDialogWindowTheme:2131427338 used because it matches string pool constant Float
 Marking drawable:icon_background:2130968591 used because it matches string pool constant ico
 Marking id:icon:2131099711 used because it matches string pool constant ico
@@ -3650,8 +3651,8 @@ Marking id:icon_group:2131099712 used because it matches string pool constant ic
 Marking layout:ime_base_split_test_activity:2131230721 used because it matches string pool constant ime
 Marking layout:ime_secondary_split_test_activity:2131230722 used because it matches string pool constant ime
 Marking id:inspection_slot_table_set:2131099714 used because it matches string pool constant ins
-Marking string:close_drawer:2131361831 used because it matches string pool constant close
-Marking string:close_sheet:2131361832 used because it matches string pool constant close
+Marking string:close_drawer:2131361832 used because it matches string pool constant close
+Marking string:close_sheet:2131361833 used because it matches string pool constant close
 Marking id:accessibility_action_clickable_span:2131099648 used because it matches string pool constant acc
 Marking id:accessibility_custom_action_0:2131099649 used because it matches string pool constant acc
 Marking id:accessibility_custom_action_1:2131099650 used because it matches string pool constant acc
@@ -3694,7 +3695,7 @@ Marking style:TextAppearance_Compat_Notification_Info:2131427340 used because it
 Marking style:TextAppearance_Compat_Notification_Line2:2131427341 used because it matches string pool constant Text
 Marking style:TextAppearance_Compat_Notification_Time:2131427342 used because it matches string pool constant Text
 Marking style:TextAppearance_Compat_Notification_Title:2131427343 used because it matches string pool constant Text
-Marking string:rom_details:2131362009 used because it matches string pool constant rom
+Marking string:rom_details:2131362011 used because it matches string pool constant rom
 Marking color:call_notification_answer_color:2130837506 used because it matches string pool constant call
 Marking color:call_notification_decline_color:2130837507 used because it matches string pool constant call
 Marking string:call_notification_answer_action:2131361807 used because it matches string pool constant call
@@ -3716,47 +3717,47 @@ Marking id:androidx_window_activity_scope:2131099691 used because it matches str
 Marking string:androidx_compose_foundation_autofill:2131361802 used because it matches string pool constant android
 Marking string:androidx_compose_ui_autofill:2131361803 used because it matches string pool constant android
 Marking string:androidx_startup:2131361804 used because it matches string pool constant android
-Marking string:selected:2131362011 used because it matches string pool constant select
-Marking string:clipboard_label:2131361830 used because it matches string pool constant clipboard
-Marking string:template_percent:2131362052 used because it matches string pool constant template
-Marking string:download_default_title:2131361857 used because it matches string pool constant download
-Marking string:download_error_exists:2131361858 used because it matches string pool constant download
-Marking string:download_error_file:2131361859 used because it matches string pool constant download
-Marking string:download_error_generic:2131361860 used because it matches string pool constant download
-Marking string:download_error_http:2131361861 used because it matches string pool constant download
-Marking string:download_error_network:2131361862 used because it matches string pool constant download
-Marking string:download_error_resume:2131361863 used because it matches string pool constant download
-Marking string:download_error_space:2131361864 used because it matches string pool constant download
-Marking string:download_manager_unavailable:2131361865 used because it matches string pool constant download
-Marking string:download_remove_failed:2131361866 used because it matches string pool constant download
-Marking string:download_removed:2131361867 used because it matches string pool constant download
-Marking string:download_start_failed:2131361868 used because it matches string pool constant download
-Marking string:download_started:2131361869 used because it matches string pool constant download
-Marking string:download_status_paused:2131361870 used because it matches string pool constant download
-Marking string:download_status_pending:2131361871 used because it matches string pool constant download
-Marking string:download_status_running:2131361872 used because it matches string pool constant download
-Marking string:download_status_successful:2131361873 used because it matches string pool constant download
-Marking string:download_status_unknown:2131361874 used because it matches string pool constant download
-Marking string:downloads_cancel:2131361875 used because it matches string pool constant download
-Marking string:downloads_delete:2131361876 used because it matches string pool constant download
-Marking string:downloads_delete_message:2131361877 used because it matches string pool constant download
-Marking string:downloads_delete_title:2131361878 used because it matches string pool constant download
-Marking string:downloads_empty_message:2131361879 used because it matches string pool constant download
-Marking string:downloads_empty_title:2131361880 used because it matches string pool constant download
-Marking string:downloads_note:2131361881 used because it matches string pool constant download
-Marking string:downloads_open_file:2131361882 used because it matches string pool constant download
-Marking string:downloads_open_folder:2131361883 used because it matches string pool constant download
-Marking string:downloads_section_active:2131361884 used because it matches string pool constant download
-Marking string:downloads_section_recent:2131361885 used because it matches string pool constant download
-Marking string:downloads_subtitle:2131361886 used because it matches string pool constant download
-Marking string:downloads_summary_active:2131361887 used because it matches string pool constant download
-Marking string:downloads_summary_active_sub:2131361888 used because it matches string pool constant download
-Marking string:downloads_summary_complete:2131361889 used because it matches string pool constant download
-Marking string:downloads_summary_done_sub:2131361890 used because it matches string pool constant download
-Marking string:downloads_title:2131361891 used because it matches string pool constant download
+Marking string:selected:2131362013 used because it matches string pool constant select
+Marking string:clipboard_label:2131361831 used because it matches string pool constant clipboard
+Marking string:template_percent:2131362054 used because it matches string pool constant template
+Marking string:download_default_title:2131361858 used because it matches string pool constant download
+Marking string:download_error_exists:2131361859 used because it matches string pool constant download
+Marking string:download_error_file:2131361860 used because it matches string pool constant download
+Marking string:download_error_generic:2131361861 used because it matches string pool constant download
+Marking string:download_error_http:2131361862 used because it matches string pool constant download
+Marking string:download_error_network:2131361863 used because it matches string pool constant download
+Marking string:download_error_resume:2131361864 used because it matches string pool constant download
+Marking string:download_error_space:2131361865 used because it matches string pool constant download
+Marking string:download_manager_unavailable:2131361866 used because it matches string pool constant download
+Marking string:download_remove_failed:2131361867 used because it matches string pool constant download
+Marking string:download_removed:2131361868 used because it matches string pool constant download
+Marking string:download_start_failed:2131361869 used because it matches string pool constant download
+Marking string:download_started:2131361870 used because it matches string pool constant download
+Marking string:download_status_paused:2131361871 used because it matches string pool constant download
+Marking string:download_status_pending:2131361872 used because it matches string pool constant download
+Marking string:download_status_running:2131361873 used because it matches string pool constant download
+Marking string:download_status_successful:2131361874 used because it matches string pool constant download
+Marking string:download_status_unknown:2131361875 used because it matches string pool constant download
+Marking string:downloads_cancel:2131361876 used because it matches string pool constant download
+Marking string:downloads_delete:2131361877 used because it matches string pool constant download
+Marking string:downloads_delete_message:2131361878 used because it matches string pool constant download
+Marking string:downloads_delete_title:2131361879 used because it matches string pool constant download
+Marking string:downloads_empty_message:2131361880 used because it matches string pool constant download
+Marking string:downloads_empty_title:2131361881 used because it matches string pool constant download
+Marking string:downloads_note:2131361882 used because it matches string pool constant download
+Marking string:downloads_open_file:2131361883 used because it matches string pool constant download
+Marking string:downloads_open_folder:2131361884 used because it matches string pool constant download
+Marking string:downloads_section_active:2131361885 used because it matches string pool constant download
+Marking string:downloads_section_recent:2131361886 used because it matches string pool constant download
+Marking string:downloads_subtitle:2131361887 used because it matches string pool constant download
+Marking string:downloads_summary_active:2131361888 used because it matches string pool constant download
+Marking string:downloads_summary_active_sub:2131361889 used because it matches string pool constant download
+Marking string:downloads_summary_complete:2131361890 used because it matches string pool constant download
+Marking string:downloads_summary_done_sub:2131361891 used because it matches string pool constant download
+Marking string:downloads_title:2131361892 used because it matches string pool constant download
 Marking attr:queryPatterns:2130772001 used because it matches string pool constant query
-Marking string:range_end:2131362006 used because it matches string pool constant range
-Marking string:range_start:2131362007 used because it matches string pool constant range
+Marking string:range_end:2131362008 used because it matches string pool constant range
+Marking string:range_start:2131362009 used because it matches string pool constant range
 Marking attr:tag:2130772017 used because it matches string pool constant tag
 Marking id:tag_accessibility_actions:2131099737 used because it matches string pool constant tag
 Marking id:tag_accessibility_clickable_spans:2131099738 used because it matches string pool constant tag
@@ -4124,6 +4125,7 @@ Marking id:tag_window_insets_animation_callback:2131099751 used because it match
 @com.rompicker.glass:string/channel_private : reachable=true
 @com.rompicker.glass:string/channel_public_default : reachable=true
 @com.rompicker.glass:string/channel_removed : reachable=true
+@com.rompicker.glass:string/check_ota_update : reachable=false
 @com.rompicker.glass:string/clear_cache_message : reachable=true
 @com.rompicker.glass:string/clear_cache_title : reachable=true
 @com.rompicker.glass:string/clear_search : reachable=true
@@ -4302,6 +4304,7 @@ Marking id:tag_window_insets_animation_callback:2131099751 used because it match
 @com.rompicker.glass:string/not_selected : reachable=true
 @com.rompicker.glass:string/offline_saved : reachable=true
 @com.rompicker.glass:string/open_in_telegram : reachable=true
+@com.rompicker.glass:string/ota_update_available : reachable=true
 @com.rompicker.glass:string/permission_denied : reachable=true
 @com.rompicker.glass:string/range_end : reachable=true
 @com.rompicker.glass:string/range_start : reachable=true
@@ -4626,178 +4629,179 @@ The root reachable resources are:
  string:channel_private:2131361824
  string:channel_public_default:2131361825
  string:channel_removed:2131361826
- string:clear_cache_message:2131361827
- string:clear_cache_title:2131361828
- string:clear_search:2131361829
- string:clipboard_label:2131361830
- string:close_drawer:2131361831
- string:close_sheet:2131361832
- string:date_unknown:2131361833
- string:date_yesterday:2131361834
- string:default_error_message:2131361835
- string:default_popup_window_title:2131361836
- string:delete_channel_message:2131361837
- string:delete_channel_title:2131361838
- string:detail_android:2131361839
- string:detail_channel_link:2131361840
- string:detail_close:2131361841
- string:detail_copy_link:2131361842
- string:detail_direct_download:2131361843
- string:detail_download:2131361844
- string:detail_downloads_links:2131361845
- string:detail_external_link:2131361846
- string:detail_favorite:2131361847
- string:detail_links_note:2131361848
- string:detail_open_chrome:2131361849
- string:detail_open_in_chrome:2131361850
- string:detail_open_post:2131361851
- string:detail_publication:2131361852
- string:detail_share:2131361853
- string:detail_telegram_links:2131361854
- string:detail_telegram_tag:2131361855
- string:detail_view_channel:2131361856
- string:download_default_title:2131361857
- string:download_error_exists:2131361858
- string:download_error_file:2131361859
- string:download_error_generic:2131361860
- string:download_error_http:2131361861
- string:download_error_network:2131361862
- string:download_error_resume:2131361863
- string:download_error_space:2131361864
- string:download_manager_unavailable:2131361865
- string:download_remove_failed:2131361866
- string:download_removed:2131361867
- string:download_start_failed:2131361868
- string:download_started:2131361869
- string:download_status_paused:2131361870
- string:download_status_pending:2131361871
- string:download_status_running:2131361872
- string:download_status_successful:2131361873
- string:download_status_unknown:2131361874
- string:downloads_cancel:2131361875
- string:downloads_delete:2131361876
- string:downloads_delete_message:2131361877
- string:downloads_delete_title:2131361878
- string:downloads_empty_message:2131361879
- string:downloads_empty_title:2131361880
- string:downloads_note:2131361881
- string:downloads_open_file:2131361882
- string:downloads_open_folder:2131361883
- string:downloads_section_active:2131361884
- string:downloads_section_recent:2131361885
- string:downloads_subtitle:2131361886
- string:downloads_summary_active:2131361887
- string:downloads_summary_active_sub:2131361888
- string:downloads_summary_complete:2131361889
- string:downloads_summary_done_sub:2131361890
- string:downloads_title:2131361891
- string:empty_no_data_message:2131361893
- string:empty_no_data_title:2131361894
- string:empty_no_favorites_message:2131361895
- string:empty_no_favorites_title:2131361896
- string:empty_no_results_message:2131361897
- string:empty_no_results_title:2131361898
- string:error_activate_channel:2131361899
- string:error_no_browser:2131361900
- string:error_open_chrome:2131361901
- string:error_open_downloads:2131361902
- string:error_open_file:2131361903
- string:error_open_telegram:2131361904
- string:error_read_channel:2131361905
- string:error_update:2131361906
- string:feed_brand_subtitle:2131361907
- string:feed_title:2131361908
- string:fetch_empty:2131361909
- string:fetch_failed:2131361910
- string:fetch_http:2131361911
- string:fetch_no_internet:2131361912
- string:fetch_timeout:2131361913
- string:filter_add:2131361914
- string:filter_all:2131361915
- string:filter_favorites:2131361916
- string:in_progress:2131361917
- string:indeterminate:2131361918
- string:keep_one_channel:2131361919
- string:lang_en:2131361920
- string:lang_es:2131361921
- string:lang_fr:2131361922
- string:lang_it:2131361923
- string:lang_nl:2131361924
- string:lang_pl:2131361925
- string:lang_pt:2131361926
- string:lang_zh:2131361927
- string:link_copied:2131361928
- string:link_fallback:2131361929
- string:load_more:2131361930
- string:load_more_end:2131361931
- string:load_more_loading:2131361932
- string:m3c_bottom_sheet_collapse_description:2131361933
- string:m3c_bottom_sheet_dismiss_description:2131361934
- string:m3c_bottom_sheet_drag_handle_description:2131361935
- string:m3c_bottom_sheet_expand_description:2131361936
- string:m3c_bottom_sheet_pane_title:2131361937
- string:m3c_dialog:2131361969
- string:m3c_snackbar_pane_title:2131361977
- string:navigation_menu:2131361999
- string:new_post:2131362000
- string:no_more_posts:2131362001
- string:not_selected:2131362002
- string:offline_saved:2131362003
- string:open_in_telegram:2131362004
- string:permission_denied:2131362005
- string:range_end:2131362006
- string:range_start:2131362007
- string:remove_from_favorites:2131362008
- string:rom_details:2131362009
- string:search_hint:2131362010
- string:selected:2131362011
- string:settings_about:2131362012
- string:settings_about_body:2131362013
- string:settings_about_disclaimer:2131362014
- string:settings_about_note:2131362015
- string:settings_about_title:2131362016
- string:settings_add_channel:2131362017
- string:settings_add_channel_subtitle:2131362018
- string:settings_builds_count:2131362019
- string:settings_cached_builds:2131362020
- string:settings_channels:2131362021
- string:settings_clear_cache:2131362022
- string:settings_clear_cache_subtitle:2131362023
- string:settings_data:2131362024
- string:settings_delete_channel:2131362025
- string:settings_experience:2131362026
- string:settings_footer:2131362027
- string:settings_language:2131362028
- string:settings_language_subtitle:2131362029
- string:settings_open_channel:2131362030
- string:settings_refresh_on_open:2131362031
- string:settings_refresh_on_open_subtitle:2131362032
- string:settings_subtitle:2131362033
- string:settings_title:2131362034
- string:settings_version:2131362035
- string:share_chooser:2131362036
- string:share_via:2131362037
- string:source_note:2131362039
- string:state_empty:2131362040
- string:state_off:2131362041
- string:state_on:2131362042
- string:status_bar_notification_info_overflow:2131362043
- string:status_builds:2131362044
- string:status_results:2131362045
- string:status_syncing:2131362046
- string:switch_role:2131362047
- string:tab:2131362048
- string:tab_downloads:2131362049
- string:tab_explore:2131362050
- string:tab_settings:2131362051
- string:template_percent:2131362052
- string:time_days:2131362053
- string:time_hours:2131362054
- string:time_minutes:2131362055
- string:time_never:2131362056
- string:time_now:2131362057
- string:tooltip_description:2131362058
- string:tooltip_label:2131362059
+ string:clear_cache_message:2131361828
+ string:clear_cache_title:2131361829
+ string:clear_search:2131361830
+ string:clipboard_label:2131361831
+ string:close_drawer:2131361832
+ string:close_sheet:2131361833
+ string:date_unknown:2131361834
+ string:date_yesterday:2131361835
+ string:default_error_message:2131361836
+ string:default_popup_window_title:2131361837
+ string:delete_channel_message:2131361838
+ string:delete_channel_title:2131361839
+ string:detail_android:2131361840
+ string:detail_channel_link:2131361841
+ string:detail_close:2131361842
+ string:detail_copy_link:2131361843
+ string:detail_direct_download:2131361844
+ string:detail_download:2131361845
+ string:detail_downloads_links:2131361846
+ string:detail_external_link:2131361847
+ string:detail_favorite:2131361848
+ string:detail_links_note:2131361849
+ string:detail_open_chrome:2131361850
+ string:detail_open_in_chrome:2131361851
+ string:detail_open_post:2131361852
+ string:detail_publication:2131361853
+ string:detail_share:2131361854
+ string:detail_telegram_links:2131361855
+ string:detail_telegram_tag:2131361856
+ string:detail_view_channel:2131361857
+ string:download_default_title:2131361858
+ string:download_error_exists:2131361859
+ string:download_error_file:2131361860
+ string:download_error_generic:2131361861
+ string:download_error_http:2131361862
+ string:download_error_network:2131361863
+ string:download_error_resume:2131361864
+ string:download_error_space:2131361865
+ string:download_manager_unavailable:2131361866
+ string:download_remove_failed:2131361867
+ string:download_removed:2131361868
+ string:download_start_failed:2131361869
+ string:download_started:2131361870
+ string:download_status_paused:2131361871
+ string:download_status_pending:2131361872
+ string:download_status_running:2131361873
+ string:download_status_successful:2131361874
+ string:download_status_unknown:2131361875
+ string:downloads_cancel:2131361876
+ string:downloads_delete:2131361877
+ string:downloads_delete_message:2131361878
+ string:downloads_delete_title:2131361879
+ string:downloads_empty_message:2131361880
+ string:downloads_empty_title:2131361881
+ string:downloads_note:2131361882
+ string:downloads_open_file:2131361883
+ string:downloads_open_folder:2131361884
+ string:downloads_section_active:2131361885
+ string:downloads_section_recent:2131361886
+ string:downloads_subtitle:2131361887
+ string:downloads_summary_active:2131361888
+ string:downloads_summary_active_sub:2131361889
+ string:downloads_summary_complete:2131361890
+ string:downloads_summary_done_sub:2131361891
+ string:downloads_title:2131361892
+ string:empty_no_data_message:2131361894
+ string:empty_no_data_title:2131361895
+ string:empty_no_favorites_message:2131361896
+ string:empty_no_favorites_title:2131361897
+ string:empty_no_results_message:2131361898
+ string:empty_no_results_title:2131361899
+ string:error_activate_channel:2131361900
+ string:error_no_browser:2131361901
+ string:error_open_chrome:2131361902
+ string:error_open_downloads:2131361903
+ string:error_open_file:2131361904
+ string:error_open_telegram:2131361905
+ string:error_read_channel:2131361906
+ string:error_update:2131361907
+ string:feed_brand_subtitle:2131361908
+ string:feed_title:2131361909
+ string:fetch_empty:2131361910
+ string:fetch_failed:2131361911
+ string:fetch_http:2131361912
+ string:fetch_no_internet:2131361913
+ string:fetch_timeout:2131361914
+ string:filter_add:2131361915
+ string:filter_all:2131361916
+ string:filter_favorites:2131361917
+ string:in_progress:2131361918
+ string:indeterminate:2131361919
+ string:keep_one_channel:2131361920
+ string:lang_en:2131361921
+ string:lang_es:2131361922
+ string:lang_fr:2131361923
+ string:lang_it:2131361924
+ string:lang_nl:2131361925
+ string:lang_pl:2131361926
+ string:lang_pt:2131361927
+ string:lang_zh:2131361928
+ string:link_copied:2131361929
+ string:link_fallback:2131361930
+ string:load_more:2131361931
+ string:load_more_end:2131361932
+ string:load_more_loading:2131361933
+ string:m3c_bottom_sheet_collapse_description:2131361934
+ string:m3c_bottom_sheet_dismiss_description:2131361935
+ string:m3c_bottom_sheet_drag_handle_description:2131361936
+ string:m3c_bottom_sheet_expand_description:2131361937
+ string:m3c_bottom_sheet_pane_title:2131361938
+ string:m3c_dialog:2131361970
+ string:m3c_snackbar_pane_title:2131361978
+ string:navigation_menu:2131362000
+ string:new_post:2131362001
+ string:no_more_posts:2131362002
+ string:not_selected:2131362003
+ string:offline_saved:2131362004
+ string:open_in_telegram:2131362005
+ string:ota_update_available:2131362006
+ string:permission_denied:2131362007
+ string:range_end:2131362008
+ string:range_start:2131362009
+ string:remove_from_favorites:2131362010
+ string:rom_details:2131362011
+ string:search_hint:2131362012
+ string:selected:2131362013
+ string:settings_about:2131362014
+ string:settings_about_body:2131362015
+ string:settings_about_disclaimer:2131362016
+ string:settings_about_note:2131362017
+ string:settings_about_title:2131362018
+ string:settings_add_channel:2131362019
+ string:settings_add_channel_subtitle:2131362020
+ string:settings_builds_count:2131362021
+ string:settings_cached_builds:2131362022
+ string:settings_channels:2131362023
+ string:settings_clear_cache:2131362024
+ string:settings_clear_cache_subtitle:2131362025
+ string:settings_data:2131362026
+ string:settings_delete_channel:2131362027
+ string:settings_experience:2131362028
+ string:settings_footer:2131362029
+ string:settings_language:2131362030
+ string:settings_language_subtitle:2131362031
+ string:settings_open_channel:2131362032
+ string:settings_refresh_on_open:2131362033
+ string:settings_refresh_on_open_subtitle:2131362034
+ string:settings_subtitle:2131362035
+ string:settings_title:2131362036
+ string:settings_version:2131362037
+ string:share_chooser:2131362038
+ string:share_via:2131362039
+ string:source_note:2131362041
+ string:state_empty:2131362042
+ string:state_off:2131362043
+ string:state_on:2131362044
+ string:status_bar_notification_info_overflow:2131362045
+ string:status_builds:2131362046
+ string:status_results:2131362047
+ string:status_syncing:2131362048
+ string:switch_role:2131362049
+ string:tab:2131362050
+ string:tab_downloads:2131362051
+ string:tab_explore:2131362052
+ string:tab_settings:2131362053
+ string:template_percent:2131362054
+ string:time_days:2131362055
+ string:time_hours:2131362056
+ string:time_minutes:2131362057
+ string:time_never:2131362058
+ string:time_now:2131362059
+ string:tooltip_description:2131362060
+ string:tooltip_label:2131362061
  style:DialogWindowTheme:2131427335
  style:EdgeToEdgeFloatingDialogWindowTheme:2131427337
  style:FloatingDialogWindowTheme:2131427338
@@ -4861,65 +4865,66 @@ Unused resources are:
  id:transition_scene_layoutid_cache:2131099763
  id:transition_transform:2131099764
  layout:splash_screen_view:2131230729
- string:dropdown_menu:2131361892
- string:m3c_date_input_headline:2131361938
- string:m3c_date_input_headline_description:2131361939
- string:m3c_date_input_invalid_for_pattern:2131361940
- string:m3c_date_input_invalid_not_allowed:2131361941
- string:m3c_date_input_invalid_year_range:2131361942
- string:m3c_date_input_label:2131361943
- string:m3c_date_input_no_input_description:2131361944
- string:m3c_date_input_title:2131361945
- string:m3c_date_picker_headline:2131361946
- string:m3c_date_picker_headline_description:2131361947
- string:m3c_date_picker_navigate_to_year_description:2131361948
- string:m3c_date_picker_no_selection_description:2131361949
- string:m3c_date_picker_scroll_to_earlier_years:2131361950
- string:m3c_date_picker_scroll_to_later_years:2131361951
- string:m3c_date_picker_switch_to_calendar_mode:2131361952
- string:m3c_date_picker_switch_to_day_selection:2131361953
- string:m3c_date_picker_switch_to_input_mode:2131361954
- string:m3c_date_picker_switch_to_next_month:2131361955
- string:m3c_date_picker_switch_to_previous_month:2131361956
- string:m3c_date_picker_switch_to_year_selection:2131361957
- string:m3c_date_picker_title:2131361958
- string:m3c_date_picker_today_description:2131361959
- string:m3c_date_picker_year_picker_pane_title:2131361960
- string:m3c_date_range_input_invalid_range_input:2131361961
- string:m3c_date_range_input_title:2131361962
- string:m3c_date_range_picker_day_in_range:2131361963
- string:m3c_date_range_picker_end_headline:2131361964
- string:m3c_date_range_picker_scroll_to_next_month:2131361965
- string:m3c_date_range_picker_scroll_to_previous_month:2131361966
- string:m3c_date_range_picker_start_headline:2131361967
- string:m3c_date_range_picker_title:2131361968
- string:m3c_dropdown_menu_collapsed:2131361970
- string:m3c_dropdown_menu_expanded:2131361971
- string:m3c_dropdown_menu_toggle:2131361972
- string:m3c_floating_toolbar_collapse:2131361973
- string:m3c_floating_toolbar_expand:2131361974
- string:m3c_search_bar_search:2131361975
- string:m3c_snackbar_dismiss:2131361976
- string:m3c_suggestions_available:2131361978
- string:m3c_time_input_dialog_title:2131361979
- string:m3c_time_picker_am:2131361980
- string:m3c_time_picker_dialog_title:2131361981
- string:m3c_time_picker_hour:2131361982
- string:m3c_time_picker_hour_24h_suffix:2131361983
- string:m3c_time_picker_hour_selection:2131361984
- string:m3c_time_picker_hour_suffix:2131361985
- string:m3c_time_picker_hour_text_field:2131361986
- string:m3c_time_picker_minute:2131361987
- string:m3c_time_picker_minute_selection:2131361988
- string:m3c_time_picker_minute_suffix:2131361989
- string:m3c_time_picker_minute_text_field:2131361990
- string:m3c_time_picker_period_toggle_description:2131361991
- string:m3c_time_picker_pm:2131361992
- string:m3c_time_picker_toggle_keyboard:2131361993
- string:m3c_time_picker_toggle_touch:2131361994
- string:m3c_tooltip_long_press_label:2131361995
- string:m3c_tooltip_pane_description:2131361996
- string:m3c_wide_navigation_rail_close_rail:2131361997
- string:m3c_wide_navigation_rail_pane_title:2131361998
- string:snackbar_pane_title:2131362038
+ string:check_ota_update:2131361827
+ string:dropdown_menu:2131361893
+ string:m3c_date_input_headline:2131361939
+ string:m3c_date_input_headline_description:2131361940
+ string:m3c_date_input_invalid_for_pattern:2131361941
+ string:m3c_date_input_invalid_not_allowed:2131361942
+ string:m3c_date_input_invalid_year_range:2131361943
+ string:m3c_date_input_label:2131361944
+ string:m3c_date_input_no_input_description:2131361945
+ string:m3c_date_input_title:2131361946
+ string:m3c_date_picker_headline:2131361947
+ string:m3c_date_picker_headline_description:2131361948
+ string:m3c_date_picker_navigate_to_year_description:2131361949
+ string:m3c_date_picker_no_selection_description:2131361950
+ string:m3c_date_picker_scroll_to_earlier_years:2131361951
+ string:m3c_date_picker_scroll_to_later_years:2131361952
+ string:m3c_date_picker_switch_to_calendar_mode:2131361953
+ string:m3c_date_picker_switch_to_day_selection:2131361954
+ string:m3c_date_picker_switch_to_input_mode:2131361955
+ string:m3c_date_picker_switch_to_next_month:2131361956
+ string:m3c_date_picker_switch_to_previous_month:2131361957
+ string:m3c_date_picker_switch_to_year_selection:2131361958
+ string:m3c_date_picker_title:2131361959
+ string:m3c_date_picker_today_description:2131361960
+ string:m3c_date_picker_year_picker_pane_title:2131361961
+ string:m3c_date_range_input_invalid_range_input:2131361962
+ string:m3c_date_range_input_title:2131361963
+ string:m3c_date_range_picker_day_in_range:2131361964
+ string:m3c_date_range_picker_end_headline:2131361965
+ string:m3c_date_range_picker_scroll_to_next_month:2131361966
+ string:m3c_date_range_picker_scroll_to_previous_month:2131361967
+ string:m3c_date_range_picker_start_headline:2131361968
+ string:m3c_date_range_picker_title:2131361969
+ string:m3c_dropdown_menu_collapsed:2131361971
+ string:m3c_dropdown_menu_expanded:2131361972
+ string:m3c_dropdown_menu_toggle:2131361973
+ string:m3c_floating_toolbar_collapse:2131361974
+ string:m3c_floating_toolbar_expand:2131361975
+ string:m3c_search_bar_search:2131361976
+ string:m3c_snackbar_dismiss:2131361977
+ string:m3c_suggestions_available:2131361979
+ string:m3c_time_input_dialog_title:2131361980
+ string:m3c_time_picker_am:2131361981
+ string:m3c_time_picker_dialog_title:2131361982
+ string:m3c_time_picker_hour:2131361983
+ string:m3c_time_picker_hour_24h_suffix:2131361984
+ string:m3c_time_picker_hour_selection:2131361985
+ string:m3c_time_picker_hour_suffix:2131361986
+ string:m3c_time_picker_hour_text_field:2131361987
+ string:m3c_time_picker_minute:2131361988
+ string:m3c_time_picker_minute_selection:2131361989
+ string:m3c_time_picker_minute_suffix:2131361990
+ string:m3c_time_picker_minute_text_field:2131361991
+ string:m3c_time_picker_period_toggle_description:2131361992
+ string:m3c_time_picker_pm:2131361993
+ string:m3c_time_picker_toggle_keyboard:2131361994
+ string:m3c_time_picker_toggle_touch:2131361995
+ string:m3c_tooltip_long_press_label:2131361996
+ string:m3c_tooltip_pane_description:2131361997
+ string:m3c_wide_navigation_rail_close_rail:2131361998
+ string:m3c_wide_navigation_rail_pane_title:2131361999
+ string:snackbar_pane_title:2131362040
  style:Theme_SplashScreen_IconBackground:2131427348

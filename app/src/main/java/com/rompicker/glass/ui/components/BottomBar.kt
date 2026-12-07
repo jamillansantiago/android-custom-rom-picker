@@ -38,6 +38,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.platform.LocalContext
 import androidx.annotation.StringRes
 import com.rompicker.glass.R
 import com.rompicker.glass.ui.theme.ActiveGreen
@@ -66,9 +67,16 @@ fun AppBottomBar(
     hasActiveDownloads: Boolean,
     modifier: Modifier = Modifier
 ) {
+    val context = LocalContext.current
+    val configuration = context.resources.configuration
+    val isTablet = configuration.screenWidthDp >= 600
+
     Box(
-        modifier = modifier
-            .fillMaxWidth()
+        modifier = if (isTablet) {
+            Modifier.width(400.dp)
+        } else {
+            modifier.fillMaxWidth()
+        }
             .navigationBarsPadding()
             .padding(horizontal = 18.dp, vertical = 10.dp),
         contentAlignment = Alignment.Center

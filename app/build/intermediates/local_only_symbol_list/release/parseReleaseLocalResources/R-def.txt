@@ -34,6 +34,7 @@ string channel_not_found
 string channel_private
 string channel_public_default
 string channel_removed
+string check_ota_update
 string clear_cache_message
 string clear_cache_title
 string clear_search
@@ -137,6 +138,7 @@ string new_post
 string no_more_posts
 string offline_saved
 string open_in_telegram
+string ota_update_available
 string permission_denied
 string remove_from_favorites
 string rom_details

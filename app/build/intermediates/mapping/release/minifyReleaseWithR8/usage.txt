@@ -34289,6 +34289,8 @@ com.rompicker.glass.R$font:
     private void <init>()
 com.rompicker.glass.R$mipmap
 com.rompicker.glass.R$string:
+    public static int check_ota_update
+    public static int ota_update_available
     private void <init>()
 com.rompicker.glass.R$style
 com.rompicker.glass.R
@@ -34450,6 +34452,9 @@ com.rompicker.glass.util.AppLocale:
     private static final java.lang.String PREFS
 com.rompicker.glass.util.FormatKt:
     public static final java.lang.String formatCount(int)
+com.rompicker.glass.util.GitHubRepository$checkForUpdate$1
+com.rompicker.glass.util.GitHubRepository$checkForUpdate$2
+com.rompicker.glass.util.GitHubRepository
 kotlin.ArrayIntrinsicsKt
 kotlin.BuilderInference
 kotlin.CharCodeJVMKt

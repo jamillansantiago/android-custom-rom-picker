@@ -1,202 +1,202 @@
 [
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout_splash_screen_view.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-splashscreen-1.2.0-38:/layout/splash_screen_view.xml"
+        "merged": "com.rompicker.glass.app-release-44:/layout_ime_base_split_test_activity.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout/ime_base_split_test_activity.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout_ime_base_split_test_activity.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout/ime_base_split_test_activity.xml"
+        "merged": "com.rompicker.glass.app-release-44:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.rompicker.glass.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notification_bg_low_pressed.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_call_answer.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_answer.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_bg_low_normal.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/layout_notification_template_part_chronometer.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout/notification_template_part_chronometer.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_notification_tile_bg.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/notification_tile_bg.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-v23_compat_splash_screen.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-splashscreen-1.2.0-38:/drawable-v23/compat_splash_screen.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-v21_notification_action_background.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-v21/notification_action_background.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_call_answer_low.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_answer_low.xml"
+        "merged": "com.rompicker.glass.app-release-44:/layout_ime_secondary_split_test_activity.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout/ime_secondary_split_test_activity.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout_ime_secondary_split_test_activity.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout/ime_secondary_split_test_activity.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_bg_normal.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_abc_vector_test.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-appcompat-resources-1.7.0-10:/drawable/abc_vector_test.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notification_bg_low_pressed.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notification_bg_normal.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_notification_icon_background.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/notification_icon_background.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notification_bg_low_normal.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/color_vector_tint_color.xml.flat",
+        "source": "com.rompicker.glass.app-ui-2:/color/vector_tint_color.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-v21_notification_action_background.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-v21/notification_action_background.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notification_bg_normal.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/color_vector_tint_color.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-ui-2:/color/vector_tint_color.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_abc_vector_test.xml.flat",
+        "source": "com.rompicker.glass.app-appcompat-resources-1.7.0-10:/drawable/abc_vector_test.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_call_answer.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_answer.xml"
+        "merged": "com.rompicker.glass.app-release-44:/color_vector_tint_theme_color.xml.flat",
+        "source": "com.rompicker.glass.app-ui-2:/color/vector_tint_theme_color.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_call_answer_video_low.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_answer_video_low.xml"
+        "merged": "com.rompicker.glass.app-release-44:/layout-v21_notification_template_icon_group.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout-v21/notification_template_icon_group.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notification_bg_low_pressed.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.rompicker.glass.app-main-45:/drawable/ic_launcher_background.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/layout-v21_notification_action.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout-v21/notification_action.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_bg_normal.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/font_manrope_variable.ttf.flat",
+        "source": "com.rompicker.glass.app-main-45:/font/manrope_variable.ttf"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_call_answer_video.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_answer_video.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_call_answer_low.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_answer_low.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_launcher_monochrome.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-main-45:/drawable/ic_launcher_monochrome.xml"
+        "merged": "com.rompicker.glass.app-release-44:/layout-v21_notification_template_custom_big.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout-v21/notification_template_custom_big.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_launcher_foreground.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-main-45:/drawable/ic_launcher_foreground.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notify_panel_notification_icon_bg.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_bg_normal_pressed.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notification_bg_normal.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout-v21_notification_template_custom_big.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout-v21/notification_template_custom_big.xml"
+        "merged": "com.rompicker.glass.app-release-44:/layout_splash_screen_view.xml.flat",
+        "source": "com.rompicker.glass.app-core-splashscreen-1.2.0-38:/layout/splash_screen_view.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-v23_compat_splash_screen_no_icon_background.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-splashscreen-1.2.0-38:/drawable-v23/compat_splash_screen_no_icon_background.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-v23_compat_splash_screen_no_icon_background.xml.flat",
+        "source": "com.rompicker.glass.app-core-splashscreen-1.2.0-38:/drawable-v23/compat_splash_screen_no_icon_background.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout_notification_template_part_chronometer.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout/notification_template_part_chronometer.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notification_bg_low_pressed.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout_custom_dialog.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout/custom_dialog.xml"
+        "merged": "com.rompicker.glass.app-release-44:/layout-v21_notification_action_tombstone.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout-v21/notification_action_tombstone.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/font_manrope_variable.ttf.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-main-45:/font/manrope_variable.ttf"
+        "merged": "com.rompicker.glass.app-release-44:/layout_custom_dialog.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout/custom_dialog.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout_notification_template_part_time.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout/notification_template_part_time.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_notification_tile_bg.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/notification_tile_bg.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_notification_icon_background.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/notification_icon_background.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notify_panel_notification_icon_bg.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout-v21_notification_template_icon_group.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout-v21/notification_template_icon_group.xml"
+        "merged": "com.rompicker.glass.app-release-44:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.rompicker.glass.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notification_bg_normal.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notification_bg_normal_pressed.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_call_answer_video_low.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_answer_video_low.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_icon_background.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-splashscreen-1.2.0-38:/drawable/icon_background.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_notification_bg.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/notification_bg.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout-v21_notification_action_tombstone.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout-v21/notification_action_tombstone.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_bg_low_pressed.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_call_decline_low.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_decline_low.xml"
+        "merged": "com.rompicker.glass.app-release-44:/layout_notification_template_part_time.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/layout/notification_template_part_time.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_splash_mark.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-main-45:/drawable/ic_splash_mark.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_call_decline_low.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_decline_low.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notification_bg_low_normal.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notification_bg_normal_pressed.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_oversize_large_icon_bg.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_oversize_large_icon_bg.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_bg_normal_pressed.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_notification_bg_low.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/notification_bg_low.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_splash_mark.xml.flat",
+        "source": "com.rompicker.glass.app-main-45:/drawable/ic_splash_mark.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_call_answer_video.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_answer_video.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_icon_background.xml.flat",
+        "source": "com.rompicker.glass.app-core-splashscreen-1.2.0-38:/drawable/icon_background.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_bg_low_normal.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/layout-v21_notification_action.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/layout-v21/notification_action.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notification_bg_low_normal.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-xhdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_call_decline.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_decline.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_bg_low_pressed.9.png"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_notification_bg_low.xml.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable/notification_bg_low.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_notification_bg.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/notification_bg.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-v23_compat_splash_screen.xml.flat",
+        "source": "com.rompicker.glass.app-core-splashscreen-1.2.0-38:/drawable-v23/compat_splash_screen.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/color_vector_tint_theme_color.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-ui-2:/color/vector_tint_theme_color.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-hdpi-v4_notification_oversize_large_icon_bg.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-hdpi-v4/notification_oversize_large_icon_bg.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_launcher_background.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-main-45:/drawable/ic_launcher_background.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.rompicker.glass.app-main-45:/drawable/ic_launcher_monochrome.xml"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/drawable_ic_call_decline.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-core-1.17.0-24:/drawable/ic_call_decline.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable-mdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "com.rompicker.glass.app-core-1.17.0-24:/drawable-mdpi-v4/notification_bg_low_normal.9.png"
     },
     {
-        "merged": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-release-44:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "/home/joseantonio/.gradle/daemon/8.14.3/com.rompicker.glass.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "com.rompicker.glass.app-release-44:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.rompicker.glass.app-main-45:/drawable/ic_launcher_foreground.xml"
     }
 ]
