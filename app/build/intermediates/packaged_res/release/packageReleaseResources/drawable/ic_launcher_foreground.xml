@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- frosted glass card -->
+    <path
+        android:pathData="M35,23 L73,23 C78.5,23 83,27.5 83,33 L83,75 C83,80.5 78.5,85 73,85 L35,85 C29.5,85 25,80.5 25,75 L25,33 C25,27.5 29.5,23 35,23 Z"
+        android:fillColor="#33FFFFFF"
+        android:strokeColor="#B3FFFFFF"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M35,23 L73,23 C78.5,23 83,27.5 83,33 L83,42 C62,51 40,40 25,33.5 C25.3,27.8 29.7,23 35,23 Z"
+        android:fillColor="#26FFFFFF" />
+
+    <!-- download arrow -->
+    <path
+        android:pathData="M54,37 L54,61"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M44,51 L54,62 L64,51"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M39,71 L69,71"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+
+    <!-- sparkle -->
+    <path
+        android:pathData="M78,18 L79.8,23.2 L85,25 L79.8,26.8 L78,32 L76.2,26.8 L71,25 L76.2,23.2 Z"
+        android:fillColor="#E6FFFFFF" />
+</vector>

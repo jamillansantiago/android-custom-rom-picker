@@ -1,0 +1,217 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.rompicker.glass.debug"
+4    android:versionCode="2"
+5    android:versionName="1.1.0-debug" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:4:5-67
+11-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:5:5-79
+12-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:5:22-76
+13    <uses-permission
+13-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:6:5-8:38
+14        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+14-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:7:9-65
+15        android:maxSdkVersion="28" />
+15-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:8:9-35
+16
+17    <queries>
+17-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:10:5-24:15
+18        <package android:name="com.android.chrome" />
+18-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:11:9-54
+18-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:11:18-51
+19        <package android:name="org.telegram.messenger" />
+19-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:12:9-58
+19-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:12:18-55
+20        <package android:name="org.telegram.messenger.web" />
+20-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:13:9-62
+20-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:13:18-59
+21        <package android:name="org.telegram.messenger.beta" />
+21-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:14:9-63
+21-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:14:18-60
+22        <package android:name="org.thunderdog.challegram" />
+22-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:15:9-61
+22-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:15:18-58
+23
+24        <intent>
+24-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:16:9-19:18
+25            <action android:name="android.intent.action.VIEW" />
+25-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:17:13-65
+25-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:17:21-62
+26
+27            <data android:scheme="https" />
+27-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:18:13-44
+27-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:18:19-41
+28        </intent>
+29        <intent>
+29-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:20:9-23:18
+30            <action android:name="android.intent.action.VIEW" />
+30-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:17:13-65
+30-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:17:21-62
+31
+32            <data android:scheme="tg" />
+32-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:18:13-44
+32-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:18:19-41
+33        </intent>
+34    </queries>
+35
+36    <permission
+36-->[androidx.core:core:1.17.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a1343f02d7079f58122187f3c2b31950/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+37        android:name="com.rompicker.glass.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+37-->[androidx.core:core:1.17.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a1343f02d7079f58122187f3c2b31950/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+38        android:protectionLevel="signature" />
+38-->[androidx.core:core:1.17.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a1343f02d7079f58122187f3c2b31950/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+39
+40    <uses-permission android:name="com.rompicker.glass.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+40-->[androidx.core:core:1.17.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a1343f02d7079f58122187f3c2b31950/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+40-->[androidx.core:core:1.17.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a1343f02d7079f58122187f3c2b31950/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+41
+42    <application
+42-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:26:5-49:19
+43        android:name="com.rompicker.glass.RomPickerApplication"
+43-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:27:9-45
+44        android:allowBackup="true"
+44-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:28:9-35
+45        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+45-->[androidx.core:core:1.17.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a1343f02d7079f58122187f3c2b31950/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+46        android:debuggable="true"
+47        android:enableOnBackInvokedCallback="true"
+47-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:29:9-51
+48        android:extractNativeLibs="false"
+49        android:icon="@mipmap/ic_launcher"
+49-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:30:9-43
+50        android:label="@string/app_name"
+50-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:31:9-41
+51        android:roundIcon="@mipmap/ic_launcher_round"
+51-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:32:9-54
+52        android:supportsRtl="true"
+52-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:33:9-35
+53        android:theme="@style/Theme.RomPicker"
+53-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:34:9-47
+54        android:usesCleartextTraffic="true" >
+54-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:35:9-44
+55        <activity
+55-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:37:9-48:20
+56            android:name="com.rompicker.glass.MainActivity"
+56-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:38:13-41
+57            android:exported="true"
+57-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:39:13-36
+58            android:label="@string/app_name"
+58-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:40:13-45
+59            android:launchMode="singleTop"
+59-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:41:13-43
+60            android:theme="@style/Theme.RomPicker"
+60-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:42:13-51
+61            android:windowSoftInputMode="adjustResize" >
+61-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:43:13-55
+62            <intent-filter>
+62-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:44:13-47:29
+63                <action android:name="android.intent.action.MAIN" />
+63-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:45:17-69
+63-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:45:25-66
+64
+65                <category android:name="android.intent.category.LAUNCHER" />
+65-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:46:17-77
+65-->/home/joseantonio/Documents/Custom ROM Picker/app/src/main/AndroidManifest.xml:46:27-74
+66            </intent-filter>
+67        </activity>
+68        <activity
+68-->[androidx.compose.ui:ui-tooling-android:1.10.6] /home/joseantonio/.gradle/caches/8.14.3/transforms/9aaa2b55ce70f281de5ce3d6a1a9cdf4/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+69            android:name="androidx.compose.ui.tooling.PreviewActivity"
+69-->[androidx.compose.ui:ui-tooling-android:1.10.6] /home/joseantonio/.gradle/caches/8.14.3/transforms/9aaa2b55ce70f281de5ce3d6a1a9cdf4/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+70            android:exported="true" />
+70-->[androidx.compose.ui:ui-tooling-android:1.10.6] /home/joseantonio/.gradle/caches/8.14.3/transforms/9aaa2b55ce70f281de5ce3d6a1a9cdf4/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+71
+72        <uses-library
+72-->[androidx.window:window:1.5.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/29915967a92008eb1287aedecda036a6/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+73            android:name="androidx.window.extensions"
+73-->[androidx.window:window:1.5.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/29915967a92008eb1287aedecda036a6/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+74            android:required="false" />
+74-->[androidx.window:window:1.5.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/29915967a92008eb1287aedecda036a6/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+75        <uses-library
+75-->[androidx.window:window:1.5.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/29915967a92008eb1287aedecda036a6/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+76            android:name="androidx.window.sidecar"
+76-->[androidx.window:window:1.5.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/29915967a92008eb1287aedecda036a6/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+77            android:required="false" />
+77-->[androidx.window:window:1.5.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/29915967a92008eb1287aedecda036a6/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+78
+79        <provider
+79-->[androidx.emoji2:emoji2:1.4.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a91c90f87cbb2b4f757c0b10c9acffd6/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+80            android:name="androidx.startup.InitializationProvider"
+80-->[androidx.emoji2:emoji2:1.4.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a91c90f87cbb2b4f757c0b10c9acffd6/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+81            android:authorities="com.rompicker.glass.debug.androidx-startup"
+81-->[androidx.emoji2:emoji2:1.4.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a91c90f87cbb2b4f757c0b10c9acffd6/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+82            android:exported="false" >
+82-->[androidx.emoji2:emoji2:1.4.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a91c90f87cbb2b4f757c0b10c9acffd6/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+83            <meta-data
+83-->[androidx.emoji2:emoji2:1.4.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a91c90f87cbb2b4f757c0b10c9acffd6/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+84-->[androidx.emoji2:emoji2:1.4.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a91c90f87cbb2b4f757c0b10c9acffd6/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+85                android:value="androidx.startup" />
+85-->[androidx.emoji2:emoji2:1.4.0] /home/joseantonio/.gradle/caches/8.14.3/transforms/a91c90f87cbb2b4f757c0b10c9acffd6/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.lifecycle:lifecycle-process:2.9.4] /home/joseantonio/.gradle/caches/8.14.3/transforms/6bdc319f794ea543ecbefc38f1cf4502/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+87-->[androidx.lifecycle:lifecycle-process:2.9.4] /home/joseantonio/.gradle/caches/8.14.3/transforms/6bdc319f794ea543ecbefc38f1cf4502/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:30:17-78
+88                android:value="androidx.startup" />
+88-->[androidx.lifecycle:lifecycle-process:2.9.4] /home/joseantonio/.gradle/caches/8.14.3/transforms/6bdc319f794ea543ecbefc38f1cf4502/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[com.squareup.okhttp3:okhttp-android:5.3.2] /home/joseantonio/.gradle/caches/8.14.3/transforms/028ed6f0b828398bd6f1b8098556ebc7/transformed/okhttp-release/AndroidManifest.xml:16:13-18:52
+90                android:name="okhttp3.internal.platform.PlatformInitializer"
+90-->[com.squareup.okhttp3:okhttp-android:5.3.2] /home/joseantonio/.gradle/caches/8.14.3/transforms/028ed6f0b828398bd6f1b8098556ebc7/transformed/okhttp-release/AndroidManifest.xml:17:17-77
+91                android:value="androidx.startup" />
+91-->[com.squareup.okhttp3:okhttp-android:5.3.2] /home/joseantonio/.gradle/caches/8.14.3/transforms/028ed6f0b828398bd6f1b8098556ebc7/transformed/okhttp-release/AndroidManifest.xml:18:17-49
+92            <meta-data
+92-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+93-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:30:17-85
+94                android:value="androidx.startup" />
+94-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:31:17-49
+95        </provider>
+96
+97        <receiver
+97-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:34:9-52:20
+98            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+98-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:35:13-76
+99            android:directBootAware="false"
+99-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:36:13-44
+100            android:enabled="true"
+100-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:37:13-35
+101            android:exported="true"
+101-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:38:13-36
+102            android:permission="android.permission.DUMP" >
+102-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:39:13-57
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:40:13-42:29
+104                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:41:17-91
+104-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:41:25-88
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:43:13-45:29
+107                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:44:17-85
+107-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:44:25-82
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:46:13-48:29
+110                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:47:17-88
+110-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:47:25-85
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:49:13-51:29
+113                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+113-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:50:17-95
+113-->[androidx.profileinstaller:profileinstaller:1.4.1] /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/AndroidManifest.xml:50:25-92
+114            </intent-filter>
+115        </receiver>
+116    </application>
+117
+118</manifest>

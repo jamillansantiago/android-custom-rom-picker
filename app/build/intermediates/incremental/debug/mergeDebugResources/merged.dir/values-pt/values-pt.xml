@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="action_add">Adicionar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_clear">Limpar</string>
+    <string name="action_clear_filters">Limpar filtros</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_refresh">Atualizar</string>
+    <string name="add_channel_formats">Formatos: t.me/s/Canal · t.me/Canal · @Canal · Canal</string>
+    <string name="add_channel_message">Cole a ligação de um canal público do Telegram. Será ativado automaticamente e as suas builds aparecerão no feed.</string>
+    <string name="add_channel_title">Adicionar canal</string>
+    <string name="add_to_favorites">Adicionar aos favoritos</string>
+    <string msgid="8719607706653693137" name="androidx_compose_foundation_autofill">"Preencher automaticamente"</string>
+    <string msgid="1150566100598813236" name="androidx_compose_ui_autofill">"Preencher automaticamente"</string>
+    <string name="cache_cleared">Cache limpa</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Atender"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Vídeo"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Recusar"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Desligar"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Alguém está ligando"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Chamada em andamento"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Filtrando uma ligação recebida"</string>
+    <string name="channel_add_failed">Não foi possível adicionar o canal</string>
+    <string name="channel_added">Canal adicionado: %1$s</string>
+    <string name="channel_already_added">Esse canal já foi adicionado.</string>
+    <string name="channel_desc_ginkgo">ROMs, kernels e guias para o Redmi Note 8 / 8T.</string>
+    <string name="channel_desc_rn9">Atualizações e builds para o Redmi Note 9 Merlin.</string>
+    <string name="channel_desc_vince">ROMs, kernels e ficheiros para o Redmi 5 Plus.</string>
+    <string name="channel_http">O Telegram respondeu HTTP %1$d</string>
+    <string name="channel_invalid">Ligação inválida. Use https://t.me/s/Canal, https://t.me/Canal, @Canal ou Canal.</string>
+    <string name="channel_network">Não foi possível ligar ao Telegram. Verifique a ligação.</string>
+    <string name="channel_not_found">Não encontrámos um canal público com esse nome.</string>
+    <string name="channel_private">Essa ligação é privada ou é um convite. Use a ligação pública do canal (t.me/s/Canal).</string>
+    <string name="channel_public_default">Canal público do Telegram.</string>
+    <string name="channel_removed">Canal eliminado: %1$s</string>
+    <string name="clear_cache_message">As builds guardadas serão removidas. Os seus favoritos, canais e transferências não são afetados.</string>
+    <string name="clear_cache_title">Limpar cache</string>
+    <string name="clear_search">Limpar pesquisa</string>
+    <string name="clipboard_label">Ligação do Telegram</string>
+    <string msgid="406453423630273620" name="close_drawer">"Fechar menu de navegação"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Fechar planilha"</string>
+    <string name="date_unknown">Data desconhecida</string>
+    <string name="date_yesterday">Ontem</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Entrada inválida"</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Janela pop-up"</string>
+    <string name="delete_channel_message">«%1$s» será removido do feed e as suas builds em cache serão eliminadas. O canal continuará a existir no Telegram.</string>
+    <string name="delete_channel_title">Eliminar canal</string>
+    <string name="detail_android">Android %1$s</string>
+    <string name="detail_channel_link">Canal %1$s</string>
+    <string name="detail_close">Fechar</string>
+    <string name="detail_copy_link">Copiar ligação</string>
+    <string name="detail_direct_download">transferência direta</string>
+    <string name="detail_download">Transferir</string>
+    <string name="detail_downloads_links">Transferências e ligações</string>
+    <string name="detail_external_link">ligação externa</string>
+    <string name="detail_favorite">Favorito</string>
+    <string name="detail_links_note">As ligações diretas são transferidas em segundo plano. As páginas de transferência abrem no Google Chrome.</string>
+    <string name="detail_open_chrome">abrir no Chrome</string>
+    <string name="detail_open_in_chrome">Abrir no Chrome</string>
+    <string name="detail_open_post">Abrir publicação no Telegram</string>
+    <string name="detail_publication">Publicação</string>
+    <string name="detail_share">Partilhar</string>
+    <string name="detail_telegram_links">Ligações do Telegram</string>
+    <string name="detail_telegram_tag">Telegram</string>
+    <string name="detail_view_channel">Ver canal</string>
+    <string name="download_default_title">Transferência</string>
+    <string name="download_error_exists">O ficheiro já existe</string>
+    <string name="download_error_file">Erro ao escrever o ficheiro</string>
+    <string name="download_error_generic">Erro de transferência</string>
+    <string name="download_error_http">O servidor recusou a transferência</string>
+    <string name="download_error_network">Erro de rede</string>
+    <string name="download_error_resume">Não é possível retomar</string>
+    <string name="download_error_space">Sem espaço</string>
+    <string name="download_manager_unavailable">O gestor de transferências do Android não está disponível</string>
+    <string name="download_remove_failed">Não foi possível eliminar a transferência</string>
+    <string name="download_removed">Transferência eliminada</string>
+    <string name="download_start_failed">Não foi possível iniciar a transferência</string>
+    <string name="download_started">Transferência iniciada · %1$s</string>
+    <string name="download_status_paused">Em pausa</string>
+    <string name="download_status_pending">Em fila</string>
+    <string name="download_status_running">A transferir</string>
+    <string name="download_status_successful">Concluído</string>
+    <string name="download_status_unknown">Desconhecido</string>
+    <string name="downloads_cancel">Cancelar transferência</string>
+    <string name="downloads_delete">Eliminar</string>
+    <string name="downloads_delete_message">«%1$s» será removido da lista. Se o ficheiro já estiver transferido, o Android também o eliminará.</string>
+    <string name="downloads_delete_title">Eliminar transferência</string>
+    <string name="downloads_empty_message">Quando transferir uma ROM ou um ficheiro do feed, aparecerá aqui com o progresso.</string>
+    <string name="downloads_empty_title">Ainda sem transferências</string>
+    <string name="downloads_note">Os ficheiros são guardados em Transferências/ROM Picker. O Android gere a transferência, mesmo que feche a app.</string>
+    <string name="downloads_open_file">Abrir ficheiro</string>
+    <string name="downloads_open_folder">Abrir pasta de transferências</string>
+    <string name="downloads_section_active">Em curso</string>
+    <string name="downloads_section_recent">Recentes</string>
+    <string name="downloads_subtitle">Ficheiros e ROMs num só lugar</string>
+    <string name="downloads_summary_active">A transferir %1$d ficheiros</string>
+    <string name="downloads_summary_active_sub">O Android continua a transferir em segundo plano</string>
+    <string name="downloads_summary_complete">%1$d concluídos</string>
+    <string name="downloads_summary_done_sub">Os seus ficheiros estão em Transferências/ROM Picker</string>
+    <string name="downloads_title">Transferências</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Menu suspenso"</string>
+    <string name="empty_no_data_message">Toque em atualizar para obter as builds mais recentes do Telegram.</string>
+    <string name="empty_no_data_title">Ainda não há nada aqui</string>
+    <string name="empty_no_favorites_message">Toque na estrela de uma ROM para a guardar aqui.</string>
+    <string name="empty_no_favorites_title">Sem favoritos</string>
+    <string name="empty_no_results_message">Experimente outra versão, canal ou tag.</string>
+    <string name="empty_no_results_title">Sem resultados</string>
+    <string name="error_activate_channel">Ative pelo menos um canal para ver ROMs</string>
+    <string name="error_no_browser">Nenhum navegador encontrado para abrir a ligação</string>
+    <string name="error_open_chrome">Não foi possível abrir o Google Chrome</string>
+    <string name="error_open_downloads">Não foi possível abrir a pasta de transferências</string>
+    <string name="error_open_file">Nenhuma app consegue abrir este ficheiro</string>
+    <string name="error_open_telegram">Não foi possível abrir o Telegram</string>
+    <string name="error_read_channel">Não foi possível ler o canal</string>
+    <string name="error_update">Não foi possível atualizar</string>
+    <string name="feed_brand_subtitle">ANDROID CUSTOM ROM PICKER</string>
+    <string name="feed_title">ROM Picker</string>
+    <string name="fetch_empty">O Telegram devolveu uma página vazia</string>
+    <string name="fetch_failed">Não foi possível ligar ao Telegram</string>
+    <string name="fetch_http">O Telegram respondeu HTTP %1$d</string>
+    <string name="fetch_no_internet">Sem ligação à Internet</string>
+    <string name="fetch_timeout">O Telegram demorou demasiado a responder</string>
+    <string name="filter_add">Adicionar</string>
+    <string name="filter_all">Tudo</string>
+    <string name="filter_favorites">Favoritos</string>
+    <string msgid="6827826412747255547" name="in_progress">"Em andamento"</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Parcialmente selecionada"</string>
+    <string name="keep_one_channel">Pelo menos um canal tem de permanecer ativo</string>
+    <string name="lang_en">English</string>
+    <string name="lang_es">Español</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_it">Italiano</string>
+    <string name="lang_nl">Nederlands</string>
+    <string name="lang_pl">Polski</string>
+    <string name="lang_pt">Português</string>
+    <string name="lang_zh">中文</string>
+    <string name="link_copied">Ligação copiada</string>
+    <string name="link_fallback">Ligação</string>
+    <string name="load_more">Carregar mais builds</string>
+    <string name="load_more_end">Chegou ao fim do feed</string>
+    <string name="load_more_loading">A carregar mais builds…</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Fechar página inferior"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Dispensar página inferior"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Alça de arrastar"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Abrir página inferior"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Página inferior"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Data informada"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Data informada: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"A data não está no padrão esperado: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Data não permitida: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"A data está fora do intervalo de anos esperado: %1$s a %2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Data"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"Nenhum"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Selecionar data"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Data selecionada"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Seleção atual: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Navegar para o ano de %1$s"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"Nenhum"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Role a tela para mostrar anos anteriores"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Role a tela para mostrar anos seguintes"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Usar o modo de entrada na agenda"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"Deslize para selecionar um ano ou toque para voltar à seleção de dia"</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Usar o modo de entrada de texto"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Mudar para o próximo mês"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Mudar para o mês anterior"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"Usar a seleção de ano"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Selecionar data"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"Hoje"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"Seletor de ano visível"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Período inválido"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Informar datas"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"Dentro do período"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Data de término"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Role a tela para mostrar o mês seguinte"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Role a tela para mostrar o mês anterior"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Data de início"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Selecionar datas"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Caixa de diálogo"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Fechado"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Aberto"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Ativar/desativar o menu suspenso"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Fechar barra de ferramentas"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Abrir barra de ferramentas"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Pesquisar"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Dispensar"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Alerta"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Sugestões abaixo"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Insira a hora"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AM"</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Selecione o horário"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Hora"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d horas"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Selecione a hora"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"%1$dh"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"por hora"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Minuto"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Selecione os minutos"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d minutos"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"por minutos"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Selecione AM ou PM"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"PM"</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Mudar para o modo de entrada de texto para informar o horário"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Mudar para o modo de relógio para informar o horário"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Mostrar dica"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Dica"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Fechar coluna"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Coluna de navegação"</string>
+    <string msgid="8471891128988107974" name="mc2_snackbar_pane_title">"Alerta"</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Menu de navegação"</string>
+    <string name="new_post">Nova publicação · %1$s</string>
+    <string name="no_more_posts">Não há mais publicações por agora</string>
+    <string msgid="6610465462668679431" name="not_selected">"Não selecionado"</string>
+    <string name="offline_saved">Offline · a mostrar conteúdo guardado</string>
+    <string name="open_in_telegram">Abrir no Telegram</string>
+    <string name="permission_denied">Permissão de armazenamento negada: não é possível guardar em Transferências</string>
+    <string msgid="5941395253238309765" name="range_end">"Fim do intervalo"</string>
+    <string msgid="7097486360902471446" name="range_start">"Início do intervalo"</string>
+    <string name="remove_from_favorites">Remover dos favoritos</string>
+    <string name="rom_details">Ver detalhes</string>
+    <string name="search_hint">Pesquisar ROM, versão ou tag…</string>
+    <string msgid="6043586758067023" name="selected">"Selecionado"</string>
+    <string name="settings_about">Sobre</string>
+    <string name="settings_about_body">Um leitor leve de canais públicos do Telegram. Inclui GinkgoUpdates, RN9Update e VinceUpdate, e pode adicionar qualquer outro canal público colando a sua ligação. Reúne as builds recentes, deteta ligações de transferência e permite abri-las no Google Chrome ou transferi-las com o Android.</string>
+    <string name="settings_about_disclaimer">Não está afiliado ao Telegram, à Xiaomi nem aos programadores das ROMs. Os ficheiros pertencem aos seus autores; verifique sempre a fonte antes de instalar.</string>
+    <string name="settings_about_note">Apenas lê a vista web pública do Telegram</string>
+    <string name="settings_about_title">Material 3 · preto sólido</string>
+    <string name="settings_add_channel">Adicionar canal</string>
+    <string name="settings_add_channel_subtitle">Cole uma ligação pública do Telegram</string>
+    <string name="settings_builds_count">%1$s · %2$d builds</string>
+    <string name="settings_cached_builds">%1$d builds em cache</string>
+    <string name="settings_channels">Canais do Telegram</string>
+    <string name="settings_clear_cache">Limpar cache do feed</string>
+    <string name="settings_clear_cache_subtitle">As builds serão obtidas novamente do Telegram</string>
+    <string name="settings_data">Dados</string>
+    <string name="settings_delete_channel">Eliminar canal</string>
+    <string name="settings_experience">Experiência</string>
+    <string name="settings_footer">Feito com carinho para a comunidade de ROMs</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_subtitle">Idioma da aplicação</string>
+    <string name="settings_open_channel">Abrir canal no Telegram</string>
+    <string name="settings_refresh_on_open">Atualizar ao abrir</string>
+    <string name="settings_refresh_on_open_subtitle">Sincroniza com o Telegram se a cache tiver mais de 15 min</string>
+    <string name="settings_subtitle">O seu feed e canais, à sua maneira</string>
+    <string name="settings_title">Definições</string>
+    <string name="settings_version">Versão %1$s · Material 3</string>
+    <string name="share_chooser">Partilhar ligação</string>
+    <string name="share_via">Via Android Custom ROM Picker</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Alerta"</string>
+    <string name="source_note">Fonte: canais públicos do Telegram · %1$s</string>
+    <string msgid="4139871816613051306" name="state_empty">"Vazio"</string>
+    <string msgid="5834637030682409883" name="state_off">"Desativado"</string>
+    <string msgid="1490883874751719580" name="state_on">"Ativado"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="status_builds">%1$d builds · %2$d canais</string>
+    <string name="status_results">%1$d resultados</string>
+    <string name="status_syncing">A sincronizar com o Telegram…</string>
+    <string msgid="2561197295334830845" name="switch_role">"Chave"</string>
+    <string msgid="1672349317127674378" name="tab">"Guia"</string>
+    <string name="tab_downloads">Transferências</string>
+    <string name="tab_explore">Explorar</string>
+    <string name="tab_settings">Definições</string>
+    <string msgid="5946805113151406391" name="template_percent">"<ns1:g id="PERCENTAGE">%1$d</ns1:g>%%"</string>
+    <string name="time_days">há %1$d d</string>
+    <string name="time_hours">há %1$d h</string>
+    <string name="time_minutes">há %1$d min</string>
+    <string name="time_never">Nunca</string>
+    <string name="time_now">Agora mesmo</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"dica"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"mostrar dica"</string>
+</resources>

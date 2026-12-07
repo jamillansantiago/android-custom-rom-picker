@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.rompicker.glass.app-debug-45:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.rompicker.glass.app-main-47:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.rompicker.glass.app-debug-45:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.rompicker.glass.app-main-47:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.rompicker.glass.app-debug-45:/font_manrope_variable.ttf.flat",
+        "source": "com.rompicker.glass.app-main-47:/font/manrope_variable.ttf"
+    },
+    {
+        "merged": "com.rompicker.glass.app-debug-45:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.rompicker.glass.app-main-47:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.rompicker.glass.app-debug-45:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.rompicker.glass.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.rompicker.glass.app-debug-45:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.rompicker.glass.app-main-47:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "com.rompicker.glass.app-debug-45:/drawable_ic_splash_mark.xml.flat",
+        "source": "com.rompicker.glass.app-main-47:/drawable/ic_splash_mark.xml"
+    }
+]

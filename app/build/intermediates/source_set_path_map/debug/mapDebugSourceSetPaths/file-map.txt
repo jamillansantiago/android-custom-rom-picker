@@ -1,0 +1,48 @@
+com.rompicker.glass.app-lifecycle-viewmodel-compose-release-0 /home/joseantonio/.gradle/caches/8.14.3/transforms/0b9c5c6b6e6f5be0351c7e78c3a5d288/transformed/lifecycle-viewmodel-compose-release/res
+com.rompicker.glass.app-lifecycle-livedata-2.9.4-1 /home/joseantonio/.gradle/caches/8.14.3/transforms/0c41f73afea0b8ad4b3f0ad3a7076d0d/transformed/lifecycle-livedata-2.9.4/res
+com.rompicker.glass.app-ui-2 /home/joseantonio/.gradle/caches/8.14.3/transforms/16ebdb6b89cffe5cd92dbab86916853f/transformed/ui/res
+com.rompicker.glass.app-material-icons-core-release-3 /home/joseantonio/.gradle/caches/8.14.3/transforms/22c55e821fe69bdfba97ed6996b60b51/transformed/material-icons-core-release/res
+com.rompicker.glass.app-window-1.5.0-4 /home/joseantonio/.gradle/caches/8.14.3/transforms/29915967a92008eb1287aedecda036a6/transformed/window-1.5.0/res
+com.rompicker.glass.app-transition-1.6.0-5 /home/joseantonio/.gradle/caches/8.14.3/transforms/30748c498d1ee0ec21a00715c22c66d2/transformed/transition-1.6.0/res
+com.rompicker.glass.app-lifecycle-viewmodel-ktx-2.9.4-6 /home/joseantonio/.gradle/caches/8.14.3/transforms/37f4d1062008d634867108b87d8a3f34/transformed/lifecycle-viewmodel-ktx-2.9.4/res
+com.rompicker.glass.app-lifecycle-livedata-core-ktx-2.9.4-7 /home/joseantonio/.gradle/caches/8.14.3/transforms/3f5244a3497ba377eb00934400900cd9/transformed/lifecycle-livedata-core-ktx-2.9.4/res
+com.rompicker.glass.app-lifecycle-runtime-compose-release-8 /home/joseantonio/.gradle/caches/8.14.3/transforms/463189edc3ca9743fe3e79c1659a4d30/transformed/lifecycle-runtime-compose-release/res
+com.rompicker.glass.app-annotation-experimental-1.4.1-9 /home/joseantonio/.gradle/caches/8.14.3/transforms/4c6b691309b0f5b49484d707386cb089/transformed/annotation-experimental-1.4.1/res
+com.rompicker.glass.app-appcompat-resources-1.7.0-10 /home/joseantonio/.gradle/caches/8.14.3/transforms/60947cf61c69709d99d8ed616d884fd3/transformed/appcompat-resources-1.7.0/res
+com.rompicker.glass.app-material-icons-extended-release-11 /home/joseantonio/.gradle/caches/8.14.3/transforms/6ab1f6cf1af2ab657fb3ce8021275bb0/transformed/material-icons-extended-release/res
+com.rompicker.glass.app-lifecycle-process-2.9.4-12 /home/joseantonio/.gradle/caches/8.14.3/transforms/6bdc319f794ea543ecbefc38f1cf4502/transformed/lifecycle-process-2.9.4/res
+com.rompicker.glass.app-savedstate-ktx-1.3.2-13 /home/joseantonio/.gradle/caches/8.14.3/transforms/6c29f6d4096dc01c2b1b0de590d2cc88/transformed/savedstate-ktx-1.3.2/res
+com.rompicker.glass.app-core-runtime-2.2.0-14 /home/joseantonio/.gradle/caches/8.14.3/transforms/7947fc66019ef0fba22bedb864963349/transformed/core-runtime-2.2.0/res
+com.rompicker.glass.app-lifecycle-runtime-release-15 /home/joseantonio/.gradle/caches/8.14.3/transforms/79be0f3d25f540399c4d391e31d16671/transformed/lifecycle-runtime-release/res
+com.rompicker.glass.app-profileinstaller-1.4.1-16 /home/joseantonio/.gradle/caches/8.14.3/transforms/810fd518416e238e01e67cbd11daf34b/transformed/profileinstaller-1.4.1/res
+com.rompicker.glass.app-ui-text-17 /home/joseantonio/.gradle/caches/8.14.3/transforms/830fb04cd6bc5c76fff13b09d4228db6/transformed/ui-text/res
+com.rompicker.glass.app-core-viewtree-1.0.0-18 /home/joseantonio/.gradle/caches/8.14.3/transforms/8991098a395cd2b33df50d2cdd3363a2/transformed/core-viewtree-1.0.0/res
+com.rompicker.glass.app-customview-poolingcontainer-1.0.0-19 /home/joseantonio/.gradle/caches/8.14.3/transforms/8d9c128a0ba68128ed6fc7da85f7d72d/transformed/customview-poolingcontainer-1.0.0/res
+com.rompicker.glass.app-activity-1.11.0-20 /home/joseantonio/.gradle/caches/8.14.3/transforms/8ec1731ebf6f42dc4a046eb31d544931/transformed/activity-1.11.0/res
+com.rompicker.glass.app-ui-graphics-21 /home/joseantonio/.gradle/caches/8.14.3/transforms/910875fe1b8c32199b200e6940b6fe7b/transformed/ui-graphics/res
+com.rompicker.glass.app-activity-ktx-1.11.0-22 /home/joseantonio/.gradle/caches/8.14.3/transforms/965157556a197a0dfc167a22ce4f1275/transformed/activity-ktx-1.11.0/res
+com.rompicker.glass.app-ui-tooling-23 /home/joseantonio/.gradle/caches/8.14.3/transforms/9aaa2b55ce70f281de5ce3d6a1a9cdf4/transformed/ui-tooling/res
+com.rompicker.glass.app-runtime-saveable-24 /home/joseantonio/.gradle/caches/8.14.3/transforms/9db87b9e4e09fd4b073a48cebcf7366c/transformed/runtime-saveable/res
+com.rompicker.glass.app-core-1.17.0-25 /home/joseantonio/.gradle/caches/8.14.3/transforms/a1343f02d7079f58122187f3c2b31950/transformed/core-1.17.0/res
+com.rompicker.glass.app-lifecycle-viewmodel-savedstate-release-26 /home/joseantonio/.gradle/caches/8.14.3/transforms/a855911a3b9d930ec29ff2cf243ec6cd/transformed/lifecycle-viewmodel-savedstate-release/res
+com.rompicker.glass.app-emoji2-1.4.0-27 /home/joseantonio/.gradle/caches/8.14.3/transforms/a91c90f87cbb2b4f757c0b10c9acffd6/transformed/emoji2-1.4.0/res
+com.rompicker.glass.app-savedstate-release-28 /home/joseantonio/.gradle/caches/8.14.3/transforms/ab7f8b1332a73efe6366e8edc10e71f2/transformed/savedstate-release/res
+com.rompicker.glass.app-core-ktx-1.17.0-29 /home/joseantonio/.gradle/caches/8.14.3/transforms/abb672d143933dcb1de7753d1cbcbdda/transformed/core-ktx-1.17.0/res
+com.rompicker.glass.app-activity-compose-1.11.0-30 /home/joseantonio/.gradle/caches/8.14.3/transforms/b1e24b05ce86d42379172da785b79d7b/transformed/activity-compose-1.11.0/res
+com.rompicker.glass.app-foundation-31 /home/joseantonio/.gradle/caches/8.14.3/transforms/b2a78ae3667747ae4880846391c9a7a5/transformed/foundation/res
+com.rompicker.glass.app-lifecycle-viewmodel-release-32 /home/joseantonio/.gradle/caches/8.14.3/transforms/c0793adc3970fe5f1e9bd06ddb3c8d04/transformed/lifecycle-viewmodel-release/res
+com.rompicker.glass.app-material3-33 /home/joseantonio/.gradle/caches/8.14.3/transforms/d1f1ce354ff31c941d6a038bc8fed799/transformed/material3/res
+com.rompicker.glass.app-coil-core-release-34 /home/joseantonio/.gradle/caches/8.14.3/transforms/d6cbea7facb5a519f41995c97b02a73d/transformed/coil-core-release/res
+com.rompicker.glass.app-graphics-path-1.0.1-35 /home/joseantonio/.gradle/caches/8.14.3/transforms/e96bb7e29ef30f7c9e73ad9376d35305/transformed/graphics-path-1.0.1/res
+com.rompicker.glass.app-lifecycle-livedata-core-2.9.4-36 /home/joseantonio/.gradle/caches/8.14.3/transforms/e9821d34595b824c39fd4ccdc82479ff/transformed/lifecycle-livedata-core-2.9.4/res
+com.rompicker.glass.app-tracing-1.2.0-37 /home/joseantonio/.gradle/caches/8.14.3/transforms/ece3545e1e9f8ad6c7d8c8d22ea84193/transformed/tracing-1.2.0/res
+com.rompicker.glass.app-startup-runtime-1.2.0-38 /home/joseantonio/.gradle/caches/8.14.3/transforms/f9255823fdfb01a90393d33b190b84e6/transformed/startup-runtime-1.2.0/res
+com.rompicker.glass.app-core-splashscreen-1.2.0-39 /home/joseantonio/.gradle/caches/8.14.3/transforms/f9a891c490ca4506517e0704b286b5da/transformed/core-splashscreen-1.2.0/res
+com.rompicker.glass.app-material-40 /home/joseantonio/.gradle/caches/8.14.3/transforms/fd00361adc8a90429c565b0d04381455/transformed/material/res
+com.rompicker.glass.app-resValues-41 /home/joseantonio/Documents/Custom ROM Picker/app/build/generated/res/resValues/debug
+com.rompicker.glass.app-updated_navigation_xml-42 /home/joseantonio/Documents/Custom ROM Picker/app/build/generated/updated_navigation_xml/debug
+com.rompicker.glass.app-packageDebugResources-43 /home/joseantonio/Documents/Custom ROM Picker/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.rompicker.glass.app-packageDebugResources-44 /home/joseantonio/Documents/Custom ROM Picker/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.rompicker.glass.app-debug-45 /home/joseantonio/Documents/Custom ROM Picker/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.rompicker.glass.app-debug-46 /home/joseantonio/Documents/Custom ROM Picker/app/src/debug/res
+com.rompicker.glass.app-main-47 /home/joseantonio/Documents/Custom ROM Picker/app/src/main/res
