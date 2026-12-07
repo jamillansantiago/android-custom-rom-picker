@@ -131,7 +131,6 @@ Marking string:link_copied:2131361928 reachable: referenced from in_memory_r8_ba
 Marking string:filter_favorites:2131361916 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:tag_unhandled_key_event_manager:2131099749 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:report_drawn:2131099729 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:action_clear:2131361794 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:action_cancel:2131361793 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:settings_about_title:2131362016 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:settings_about_body:2131362013 reachable: referenced from in_memory_r8_base_classes0.dex
@@ -152,6 +151,7 @@ Marking string:downloads_note:2131361881 reachable: referenced from in_memory_r8
 Marking string:downloads_section_recent:2131361885 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:downloads_section_active:2131361884 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:settings_footer:2131362027 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_clear:2131361794 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking id:is_pooling_container_tag:2131099715 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking font:manrope_variable:2131034112 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:download_started:2131361869 reachable: referenced from in_memory_r8_base_classes0.dex
@@ -215,10 +215,10 @@ Marking string:app_name:2131361805 reachable: referenced from in_memory_r8_base_
 Marking string:settings_version:2131362035 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:settings_cached_builds:2131362020 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:source_note:2131362039 reachable: referenced from in_memory_r8_base_classes0.dex
-Marking string:settings_language:2131362028 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:delete_channel_title:2131361838 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:clear_cache_message:2131361827 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:clear_cache_title:2131361828 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_language:2131362028 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:downloads_delete_title:2131361878 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:add_channel_title:2131361800 reachable: referenced from in_memory_r8_base_classes0.dex
 Marking string:error_activate_channel:2131361899 reachable: referenced from in_memory_r8_base_classes0.dex
@@ -1636,6 +1636,7 @@ FILL
 Dst
 fvt
 ms
+author
 meter
 PhotographicSensitivity
 TRUE
@@ -1943,6 +1944,7 @@ child
 manning
 UNDO
 RESULT_BASELINE_PROFILE_NOT_FOUND
+GitHub
 RESULT_DELETE_SKIP_FILE_SUCCESS
 SDK_INT
 WordBreak.None
@@ -2268,6 +2270,7 @@ findViewByAccessibilityIdTraversal
 sun.net.http.allowRestrictedHeaders
 Idle
 HardLight
+Discord
 kotlin.String.Companion
 process
 LocalDensity
@@ -2447,6 +2450,7 @@ android.permission.ACCESS_NETWORK_STATE
 STARTED
 NeverEqualPolicy
 jsoup.attrs
+jamillansantiago
 timeUnit
 G3121
 G3123
@@ -3260,6 +3264,7 @@ bufferEndSegment$volatile
 InversePrimary
 local_uri
 NOT_IN_STACK
+uh_xd
 OffsetTimeOriginal
 desc
 TypefaceCompatApi31Impl

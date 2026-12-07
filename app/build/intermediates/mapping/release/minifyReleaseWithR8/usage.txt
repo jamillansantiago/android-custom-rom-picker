@@ -34436,6 +34436,7 @@ com.rompicker.glass.ui.components.BottomTab:
     public static synthetic com.rompicker.glass.ui.components.BottomTab copy$default(com.rompicker.glass.ui.components.BottomTab,int,androidx.compose.ui.graphics.vector.ImageVector,int,java.lang.Object)
 com.rompicker.glass.ui.screens.ComposableSingletons$SettingsScreenKt:
     public final kotlin.jvm.functions.Function3 getLambda$1019124915$Android_Custom_ROM_Picker_app_release()
+    public final kotlin.jvm.functions.Function3 getLambda$461140852$Android_Custom_ROM_Picker_app_release()
 com.rompicker.glass.ui.theme.ThemeKt:
     public static final long getInfo()
 com.rompicker.glass.util.AppIntents:
@@ -61387,6 +61388,7 @@ com.rompicker.glass.ui.screens.ComposableSingletons$SettingsScreenKt:
     public static kotlin.jvm.functions.Function3 getLambda$-518247867$Android_Custom_ROM_Picker_app_release()
     public static kotlin.jvm.functions.Function3 getLambda$1509896514$Android_Custom_ROM_Picker_app_release()
     public static kotlin.jvm.functions.Function3 getLambda$1522424926$Android_Custom_ROM_Picker_app_release()
+    public static kotlin.jvm.functions.Function3 getLambda$1768302848$Android_Custom_ROM_Picker_app_release()
     public static kotlin.jvm.functions.Function3 getLambda$1861577774$Android_Custom_ROM_Picker_app_release()
     public static kotlin.jvm.functions.Function3 getLambda$356530793$Android_Custom_ROM_Picker_app_release()
     public static kotlin.jvm.functions.Function2 getLambda$367127351$Android_Custom_ROM_Picker_app_release()

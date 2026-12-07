@@ -411,6 +411,46 @@ fun SettingsScreen(
                 }
             }
         }
+        item(key = "author") {
+            AppCard(
+                modifier = Modifier.fillMaxWidth(),
+                contentPadding = PaddingValues(18.dp)
+            ) {
+                Column(Modifier.fillMaxWidth()) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = "GitHub",
+                            color = TextSecondary,
+                            fontSize = 18.sp,
+                            fontWeight = FontWeight.Bold
+                        )
+                        Spacer(Modifier.width(11.dp))
+                        Text(
+                            text = "jamillansantiago",
+                            color = TextPrimary,
+                            style = MaterialTheme.typography.titleMedium
+                        )
+                    }
+                    Spacer(Modifier.height(8.dp))
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = "Discord",
+                            color = TextSecondary,
+                            fontSize = 18.sp,
+                            fontWeight = FontWeight.Bold
+                        )
+                        Spacer(Modifier.width(11.dp))
+                        Text(
+                            text = "uh_xd",
+                            color = TextPrimary,
+                            style = MaterialTheme.typography.titleMedium
+                        )
+                    }
+                }
+            }
+        }
+
+
 
         item(key = "footer") {
             Text(
