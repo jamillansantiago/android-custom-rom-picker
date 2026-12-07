@@ -5,23 +5,23 @@
 **GitHub:** [jamillansantiago](https://github.com/jamillansantiago)  
 **Discord:** uh_xd
 
-Android Custom ROM Picker is an app that let you see and download custom ROMs from Telegram.
+Android Custom ROM Picker is an app that lets you see and download custom ROMs from Telegram.
 
-## APK de release
+## Release APK
 
-- `Android-Custom-ROM-Picker-1.1.0-release.apk` (raíz del proyecto)
-- `app/build/outputs/apk/release/app-release.apk` (salida de Gradle)
+- `Android-Custom-ROM-Picker-1.1.0-release.apk` (root project)
+- `app/build/outputs/apk/release/app-release.apk` (Gradle output)
 
-- Paquete: `com.rompicker.glass`
-- Versión: `1.1.0` (`versionCode 2`)
-- Android mínimo: 8.0 (API 26) · objetivo: API 36
-- Firma: APK Signature Scheme v2 con keystore propio
-- SHA-256 del APK: `81cd95d44fd42e30370159f449f02405929f5cfac454af75fb07a0b25f984d2a`
+- Package: `com.rompicker.glass`
+- Version: 1.1.0 (versionCode 2)
+- Minimum Android: 8.0 (API 26) · Target: API 36
+- Signing: APK Signature Scheme v2 with own keystore
+- SHA-256 APK: `81cd95d44fd42e30370159f449f02405929f5cfac454af75fb07a0b25f984d2a`
 
-### Instalar
+### Installation
 
 ```bash
 adb install -r Android-Custom-ROM-Picker-1.1.0-release.apk
 ```
 
-El APK de release se puede instalar junto al APK de debug (`com.rompicker.glass.debug`).
+The release APK can be installed alongside the debug APK (`com.rompicker.glass.debug`).
